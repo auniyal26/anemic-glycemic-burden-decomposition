@@ -1,0 +1,109 @@
+﻿panel,scenario,mode,dataset,period,n
+HG6,recorded,unweighted,NHANES,2005–2008,2294
+HG6,recorded,unweighted,NHANES,2009–2018,6637
+HG6,recorded,unweighted,NHANES,2021–2023,1806
+HG6,recorded,unweighted,KNHANES,2019,3710
+HG6,recorded,unweighted,KNHANES,2020,3497
+HG6,recorded,unweighted,KNHANES,2021,3419
+HG6,recorded,age_sex_candidate_weighted,NHANES,2005–2008,2294
+HG6,recorded,age_sex_candidate_weighted,NHANES,2009–2018,6637
+HG6,recorded,age_sex_candidate_weighted,NHANES,2021–2023,1806
+HG6,recorded,age_sex_candidate_weighted,KNHANES,2019,3710
+HG6,recorded,age_sex_candidate_weighted,KNHANES,2020,3497
+HG6,recorded,age_sex_candidate_weighted,KNHANES,2021,3419
+HG5,recorded,unweighted,NHANES,2005–2008,2326
+HG5,recorded,unweighted,NHANES,2009–2018,6801
+HG5,recorded,unweighted,NHANES,2021–2023,1904
+HG5,recorded,unweighted,KNHANES,2019,3713
+HG5,recorded,unweighted,KNHANES,2020,3497
+HG5,recorded,unweighted,KNHANES,2021,3419
+HG5,recorded,unweighted,KNHANES,2022,3178
+HG5,recorded,unweighted,KNHANES,2023,3660
+HG5,recorded,unweighted,KNHANES,2024,3641
+HG5,recorded,age_sex_candidate_weighted,NHANES,2005–2008,2326
+HG5,recorded,age_sex_candidate_weighted,NHANES,2009–2018,6801
+HG5,recorded,age_sex_candidate_weighted,NHANES,2021–2023,1904
+HG5,recorded,age_sex_candidate_weighted,KNHANES,2019,3713
+HG5,recorded,age_sex_candidate_weighted,KNHANES,2020,3497
+HG5,recorded,age_sex_candidate_weighted,KNHANES,2021,3419
+HG5,recorded,age_sex_candidate_weighted,KNHANES,2022,3178
+HG5,recorded,age_sex_candidate_weighted,KNHANES,2023,3660
+HG5,recorded,age_sex_candidate_weighted,KNHANES,2024,3641
+HG4,recorded,unweighted,NHANES,2005–2008,2326
+HG4,recorded,unweighted,NHANES,2009–2018,6801
+HG4,recorded,unweighted,NHANES,2021–2023,1904
+HG4,recorded,unweighted,KNHANES,2019,3713
+HG4,recorded,unweighted,KNHANES,2020,3497
+HG4,recorded,unweighted,KNHANES,2021,3419
+HG4,recorded,unweighted,KNHANES,2022,3178
+HG4,recorded,unweighted,KNHANES,2023,3660
+HG4,recorded,unweighted,KNHANES,2024,3642
+HG4,recorded,unweighted,MIDJA,Wave 1,286
+HG4,recorded,unweighted,MIDJA,Wave 2,242
+HG4,recorded,age_sex_candidate_weighted,NHANES,2005–2008,2326
+HG4,recorded,age_sex_candidate_weighted,NHANES,2009–2018,6801
+HG4,recorded,age_sex_candidate_weighted,NHANES,2021–2023,1904
+HG4,recorded,age_sex_candidate_weighted,KNHANES,2019,3713
+HG4,recorded,age_sex_candidate_weighted,KNHANES,2020,3497
+HG4,recorded,age_sex_candidate_weighted,KNHANES,2021,3419
+HG4,recorded,age_sex_candidate_weighted,KNHANES,2022,3178
+HG4,recorded,age_sex_candidate_weighted,KNHANES,2023,3660
+HG4,recorded,age_sex_candidate_weighted,KNHANES,2024,3642
+HG4,recorded,age_sex_candidate_weighted,MIDJA,Wave 1,286
+HG4,recorded,age_sex_candidate_weighted,MIDJA,Wave 2,242
+G3,recorded,unweighted,NHANES,2005–2008,2300
+G3,recorded,unweighted,NHANES,2009–2018,6653
+G3,recorded,unweighted,NHANES,2021–2023,1812
+G3,recorded,unweighted,KNHANES,2019,3710
+G3,recorded,unweighted,KNHANES,2020,3497
+G3,recorded,unweighted,KNHANES,2021,3419
+G3,recorded,unweighted,MIDUS,Core M2,1069
+G3,recorded,unweighted,MIDUS,Refresher MR1,645
+G3,recorded,age_sex_candidate_weighted,NHANES,2005–2008,2300
+G3,recorded,age_sex_candidate_weighted,NHANES,2009–2018,6653
+G3,recorded,age_sex_candidate_weighted,NHANES,2021–2023,1812
+G3,recorded,age_sex_candidate_weighted,KNHANES,2019,3710
+G3,recorded,age_sex_candidate_weighted,KNHANES,2020,3497
+G3,recorded,age_sex_candidate_weighted,KNHANES,2021,3419
+G3,recorded,age_sex_candidate_weighted,MIDUS,Core M2,1069
+G3,recorded,age_sex_candidate_weighted,MIDUS,Refresher MR1,645
+HG5,alternative_HbA1c,unweighted,NHANES,2005–2008,2326
+HG5,alternative_HbA1c,unweighted,NHANES,2009–2018,6801
+HG5,alternative_HbA1c,unweighted,NHANES,2021–2023,1904
+HG5,alternative_HbA1c,unweighted,KNHANES,2019,3713
+HG5,alternative_HbA1c,unweighted,KNHANES,2020,3497
+HG5,alternative_HbA1c,unweighted,KNHANES,2021,3419
+HG5,alternative_HbA1c,unweighted,KNHANES,2022,3178
+HG5,alternative_HbA1c,unweighted,KNHANES,2023,3660
+HG5,alternative_HbA1c,unweighted,KNHANES,2024,3641
+HG5,alternative_HbA1c,age_sex_candidate_weighted,NHANES,2005–2008,2326
+HG5,alternative_HbA1c,age_sex_candidate_weighted,NHANES,2009–2018,6801
+HG5,alternative_HbA1c,age_sex_candidate_weighted,NHANES,2021–2023,1904
+HG5,alternative_HbA1c,age_sex_candidate_weighted,KNHANES,2019,3713
+HG5,alternative_HbA1c,age_sex_candidate_weighted,KNHANES,2020,3497
+HG5,alternative_HbA1c,age_sex_candidate_weighted,KNHANES,2021,3419
+HG5,alternative_HbA1c,age_sex_candidate_weighted,KNHANES,2022,3178
+HG5,alternative_HbA1c,age_sex_candidate_weighted,KNHANES,2023,3660
+HG5,alternative_HbA1c,age_sex_candidate_weighted,KNHANES,2024,3641
+HG4,alternative_HbA1c,unweighted,NHANES,2005–2008,2326
+HG4,alternative_HbA1c,unweighted,NHANES,2009–2018,6801
+HG4,alternative_HbA1c,unweighted,NHANES,2021–2023,1904
+HG4,alternative_HbA1c,unweighted,KNHANES,2019,3713
+HG4,alternative_HbA1c,unweighted,KNHANES,2020,3497
+HG4,alternative_HbA1c,unweighted,KNHANES,2021,3419
+HG4,alternative_HbA1c,unweighted,KNHANES,2022,3178
+HG4,alternative_HbA1c,unweighted,KNHANES,2023,3660
+HG4,alternative_HbA1c,unweighted,KNHANES,2024,3642
+HG4,alternative_HbA1c,unweighted,MIDJA,Wave 1,286
+HG4,alternative_HbA1c,unweighted,MIDJA,Wave 2,242
+HG4,alternative_HbA1c,age_sex_candidate_weighted,NHANES,2005–2008,2326
+HG4,alternative_HbA1c,age_sex_candidate_weighted,NHANES,2009–2018,6801
+HG4,alternative_HbA1c,age_sex_candidate_weighted,NHANES,2021–2023,1904
+HG4,alternative_HbA1c,age_sex_candidate_weighted,KNHANES,2019,3713
+HG4,alternative_HbA1c,age_sex_candidate_weighted,KNHANES,2020,3497
+HG4,alternative_HbA1c,age_sex_candidate_weighted,KNHANES,2021,3419
+HG4,alternative_HbA1c,age_sex_candidate_weighted,KNHANES,2022,3178
+HG4,alternative_HbA1c,age_sex_candidate_weighted,KNHANES,2023,3660
+HG4,alternative_HbA1c,age_sex_candidate_weighted,KNHANES,2024,3642
+HG4,alternative_HbA1c,age_sex_candidate_weighted,MIDJA,Wave 1,286
+HG4,alternative_HbA1c,age_sex_candidate_weighted,MIDJA,Wave 2,242

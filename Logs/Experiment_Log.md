@@ -4384,3 +4384,232 @@ Remaining tasks:
 Independent population validation and complete end-to-end pipeline reproduction remain outstanding.
 
 **Status:** Reviewer-directed experimental validation completed — 28 November 2026. Reference integrity verified. Manuscript and supplementary material consolidated. Submission preparation underway.
+
+<a id="log-dec-07"></a>
+
+# Research Log — 7 December 2026
+
+## Goal
+
+Extend HG7 beyond the original NHANES testbed and investigate whether physiological structures, coordinate interpretations and clinical relationships are conserved across independent datasets.
+
+HG7 Draft 1 was submitted for supervisor review. The original manuscript and experimental pipeline remain frozen.
+
+## Data and Measurement Spaces
+
+Integrated NHANES, KNHANES, MIDUS and MIDJA through compatible physiological measurement panels.
+
+| Panel | Measurements | Datasets |
+|---|---|---|
+| HG7 | Original seven markers | NHANES |
+| HG6 | Excluding RDW | NHANES, KNHANES |
+| HG5 | Excluding RDW and insulin | NHANES, KNHANES |
+| HG4 | Hb, RBC, MCV, HbA1c | NHANES, KNHANES, MIDJA |
+| G3 | HbA1c, FPG, log-insulin | NHANES, KNHANES, MIDUS |
+
+KNHANES 2019–2024 was acquired and audited. Cross-population consensus experiments were restricted to ages 40–74.
+
+## Experiments Completed — External Validation Scripts 13–20
+
+- **13 — KNHANES compatibility audit:** Established physiological measurement coverage across six survey years.
+- **14 — Measurement harmonisation:** Identified compatible panels, eligibility requirements and potential assay discrepancies.
+- **15 — Cross-population PCA/CCA:** Evaluated structural correspondence against frozen NHANES references.
+- **16 — Cross-population consensus:** Established equal-population consensus representations and leave-one-population-out evaluation.
+- **17 — Coordinate semantic correspondence:** Investigated coordinate alignment, measurement fingerprints, Jacobian correspondence and biological anchoring.
+- **18 — Population deviation geometry:** Quantified distributional displacement through Mahalanobis, Bures–Wasserstein and Gaussian divergence metrics.
+- **19 — Nonlinear physiological geometry:** Evaluated conditional nonlinear relationships, Jacobians, Hessians and cross-population generalisation.
+- **20 — Clinical correspondence:** Investigated frozen coordinate associations with PHQ-9, CES-D and CRP, including bidirectional PHQ-9 transfer.
+
+## Principal Results
+
+### Cross-Population Structural Conservation
+
+Completed 2,352 structural comparison rows and 314 bootstrap intervals in Script 16, without computational failures.
+
+G3 first-two-PC consensus similarities ranged from **0.9834 to 0.9982** across NHANES, KNHANES and MIDUS.
+
+| Panel | Held-out cohort | Shared similarity | Discordant similarity |
+|---|---|---:|---:|
+| HG6 | KNHANES 2020 | 0.9142 | 0.8486 |
+| HG6 | NHANES 2021–2023 | 0.9491 | 0.8875 |
+| HG4 | MIDJA Wave 1 | 0.9317 | 0.8901 |
+| HG4 | MIDJA Wave 2 | 0.9402 | 0.8948 |
+
+Leading PCA directions demonstrated greater temporal variability in some NHANES comparisons despite relatively conserved canonical structures.
+
+### Coordinate-Level Correspondence
+
+HG6 glycaemia-restricted coordinates demonstrated matched Jacobian cosines of **0.9603–0.9920** across KNHANES 2019–2021.
+
+HG4 shared and discordant coordinates demonstrated substantial correspondence across the American, Korean and Japanese datasets.
+
+HG5 individual shared and discordant coordinates demonstrated weaker correspondence. Multi-dimensional private axes remained individually non-identifiable.
+
+Structural correspondence does not independently establish biological equivalence.
+
+### Population Deviation Geometry
+
+Completed 324 distance estimates and 194 bootstrap intervals.
+
+Within matched reference spaces, mean displacement generally accounted for more distributional deviation than covariance differences.
+
+Haematology-restricted coordinates accounted for the largest whitened deviation allocations in several HG4 comparisons.
+
+Physiological structural similarity and distributional proximity were therefore treated as distinct properties. Coordinate-level allocations remain basis-dependent.
+
+### Nonlinear Geometry
+
+| Conditional relationship | Jacobian cosine range |
+|---|---:|
+| G3 internal glycaemic | 0.9377–0.9991 |
+| HG6 glycaemic-to-haematological | 0.8419–0.9393 |
+| HG6 haematological-to-glycaemic | 0.4192–0.6993 |
+| HG4 haematological-to-glycaemic | −0.7393–0.8704 |
+
+Quadratic models did not consistently improve held-out prediction. Hessian correspondence was weaker and more heterogeneous than Jacobian correspondence.
+
+The findings do not support replacing the original linear canonical framework with a universally nonlinear representation.
+
+### Biological Construct Correspondence
+
+The HG4 shared group demonstrated the largest conditional CRP association across all five evaluated NHANES and KNHANES cohorts.
+
+| Cohort | Shared conditional partial R² |
+|---|---:|
+| NHANES 2005–2008 | 4.14% |
+| NHANES 2021–2023 | 3.59% |
+| KNHANES 2022 | 2.14% |
+| KNHANES 2023 | 1.41% |
+| KNHANES 2024 | 1.56% |
+
+The HG6 discordant group demonstrated the largest conditional PHQ-9 association across all three NHANES periods and KNHANES 2020.
+
+These findings provide preliminary external biological and phenotypic correspondence under the specified common coordinate maps.
+
+### Clinical Transportability
+
+NHANES-trained PHQ-9 prediction in KNHANES 2020:
+
+| Panel | MSE improvement over demographic baseline |
+|---|---:|
+| HG6 | −0.29530 |
+| HG5 | −0.41636 |
+| HG4 | −0.51827 |
+| G3 | +0.25907 |
+
+Conversely, HG6 models trained on KNHANES demonstrated positive predictive gains across all three NHANES evaluation periods.
+
+The asymmetry indicates that physiological correspondence does not necessarily imply clinical transportability.
+
+MIDJA CES-D prediction remained unfavourable, while MIDUS demonstrated modest local predictive gains.
+
+## Emerging Theoretical Direction
+
+The principal research question has expanded from physiological decomposition to the identification of conserved physiological organisation across heterogeneous human populations.
+
+Consider:
+
+$$
+X_e=f_e^{-1}(Z_e)
+$$
+
+where $e$ denotes the population or observational environment.
+
+Conceptually:
+
+$$
+Z_e=Z_{\mathrm{conserved}}+\Delta Z_e
+$$
+
+and
+
+$$
+Y_e=g_e(Z_e,C_e)+\epsilon_e
+$$
+
+The working hypothesis is that physiological organisation may contain conserved statistical relationships, while coordinate distributions and phenotype mappings remain environment-dependent.
+
+The additive conserved/deviation formulation is a proposed theoretical abstraction, not an empirically identified decomposition.
+
+Three distinct forms of invariance must be investigated:
+
+1. Structural invariance.
+2. Biological construct invariance.
+3. Clinical relationship invariance.
+
+The long-term objective is to establish whether these properties can support a generalisable, reversible and biologically interpretable representation of human physiology.
+
+## Future Experimental Direction
+
+### Methodological and Comparative Validation
+
+- Establish the precise novelty relative to existing physiological representations and population-transfer frameworks.
+- Benchmark against D-CCA, JIVE, AJIVE, MOFA, PULSE and conventional clinical models where applicable.
+- Investigate common principal components, invariant prediction and alternative domain adaptation methods.
+- Establish whether HG representations provide measurable advantages beyond established canonical decompositions.
+
+### Statistical Validation — TVR Recommendations
+
+- Extend evaluation beyond explained variance.
+- Incorporate AIC, BIC, likelihood-based comparisons, effect sizes and appropriate nested-model tests.
+- Evaluate GLM, GAM, GLMM and GAMM formulations where scientifically justified.
+- Implement survey-design-adjusted inference and multiplicity correction.
+- Investigate confounder sensitivity and population heterogeneity.
+- Strengthen independent theoretical understanding of the underlying mathematical relationships.
+
+### Biological and Causal Validation
+
+- Identify reproducible biological signatures of shared, discordant and private coordinates.
+- Investigate why discordant associations persist despite clinical transfer deterioration.
+- Separate measurement, calibration, demographic and disease-related sources of population variation.
+- Investigate longitudinal coordinate changes and temporal precedence.
+- Develop causal identification strategies and prospective mechanistic experiments.
+- Extend the framework to independently collected physiological and multimodal data.
+
+## Interpretation and Scientific Claim Boundaries
+
+The present investigation provides preliminary evidence of conserved physiological geometry, selective coordinate correspondence and reproducible biological associations.
+
+Clinical transportability remains heterogeneous.
+
+The results do not establish:
+
+- Universal physiological invariance.
+- Causal biological identification.
+- Full HG7 external validation.
+- Global methodological superiority.
+- Clinical readiness.
+- Unprecedented methodological novelty.
+
+Measurement harmonisation, survey-design equivalence and confirmatory statistical validation remain outstanding. MIDJA waves contain overlapping participants.
+
+## Artifacts
+
+- [External validation scripts and results](../External_Validation/)
+- [Cross-population consensus](../External_Validation/Results/16_cross_population_consensus/)
+- [Coordinate correspondence](../External_Validation/Results/17_coordinate_semantic_correspondence/)
+- [Population deviation geometry](../External_Validation/Results/18_population_deviation_geometry/)
+- [Nonlinear physiological geometry](../External_Validation/Results/19_nonlinear_physiological_geometry/)
+- [Clinical correspondence](../External_Validation/Results/20_clinical_invariance/)
+
+From Script 18 onwards, results follow a consolidated three-file structure:
+
+- Readout Markdown.
+- Aggregate results archive.
+- Versioned provenance manifest.
+
+Participant-level records remain local. Reproduction requires lawful dataset access, documented preprocessing and matching computational dependencies.
+
+## Final Session Decision
+
+Freeze External Validation Scripts 13–20 as the exploratory cross-population baseline.
+
+Preserve HG7 Draft 1 unchanged pending supervisor review.
+
+Establish physiological invariance, population deviation and clinical transportability as the prospective direction of Paper 2.
+
+Prioritise scientific novelty, comparative benchmarking and biological identification over further indiscriminate experimental expansion.
+
+**Status:** Exploratory cross-population investigation completed — 7 December 2026. Preliminary evidence established for Paper 2. Confirmatory validation pending.
+
+---

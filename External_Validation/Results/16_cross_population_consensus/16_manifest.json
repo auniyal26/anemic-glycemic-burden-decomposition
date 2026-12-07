@@ -1,0 +1,149 @@
+{
+  "script": "16_cross_population_consensus.py",
+  "created_utc": "2026-12-07T08:15:06.650826+00:00",
+  "panels": {
+    "HG6": [
+      "Hb",
+      "RBC",
+      "MCV",
+      "HbA1c",
+      "FPG",
+      "logInsulin"
+    ],
+    "HG5": [
+      "Hb",
+      "RBC",
+      "MCV",
+      "HbA1c",
+      "FPG"
+    ],
+    "HG4": [
+      "Hb",
+      "RBC",
+      "MCV",
+      "HbA1c"
+    ],
+    "G3": [
+      "HbA1c",
+      "FPG",
+      "logInsulin"
+    ]
+  },
+  "age_range": [
+    40,
+    74
+  ],
+  "age_sex_target": "equal mass in 6 cells (40–49,50–59,60–74 by sex)",
+  "min_cell": 10,
+  "bootstrap": 199,
+  "random_controls": 199,
+  "source_hashes": {
+    "script15_manifest": "f2a40a74f3ac32a18600205fa6c6823e8d833da2e542f4b466aa5b5150899cd2",
+    "script16": "8a9edd90b61b4fe995d8d4b581cdcee18b791063e665188b07a01679632e200b"
+  },
+  "midus_midja_sources": [
+    {
+      "dataset": "MIDUS",
+      "period": "Core M2",
+      "file": "M2_BIO_AGGREGATE_N1255_20240405.sav",
+      "sha256": "d599e45cd7d6e5891c00f8779c030186a98ff027889aa7bcc2e6476433fefde8",
+      "fields": {
+        "HbA1c": "B4BHA1C",
+        "FPG": "B4BGLUC",
+        "insulin": "B4BINSLN",
+        "age": "B4ZAGE",
+        "sex": "B1PRSEX"
+      },
+      "labels": {
+        "HbA1c": "Blood Hemoglobin A1c %",
+        "FPG": "Blood Fasting Glucose levels mg/dL",
+        "insulin": "Blood Fasting Insulin levels uIU/mL",
+        "age": "Respondent age at clinic visit",
+        "sex": "Respondent's sex"
+      },
+      "RBC_conversion": null
+    },
+    {
+      "dataset": "MIDUS",
+      "period": "Refresher MR1",
+      "file": "MR1_BIO_AGGREGATE_N863_20240405.sav",
+      "sha256": "0a7d0252c0fc31f3fcdbbabf281e35f744c98af1208ad4f11149466aab29b8b5",
+      "fields": {
+        "HbA1c": "RA4BHA1C",
+        "FPG": "RA4BGLUC",
+        "insulin": "RA4BINSLN",
+        "age": "RA4ZAGE",
+        "sex": "RA1PRSEX"
+      },
+      "labels": {
+        "HbA1c": "Blood Hemoglobin A1c %",
+        "FPG": "Blood Fasting Glucose levels mg/dL",
+        "insulin": "Blood Fasting Insulin levels uIU/mL",
+        "age": "Respondent age at clinic visit",
+        "sex": "Respondent's sex"
+      },
+      "RBC_conversion": null
+    },
+    {
+      "dataset": "MIDJA",
+      "period": "Wave 1",
+      "file": "MIDJA_1_Biomarker_Public_N382_20180816.sav",
+      "sha256": "56fdbff8ec9dcdae5ea88c7e998913cac4711e435d551b536132011f196423ae",
+      "fields": {
+        "Hb": "J2CHGB",
+        "RBC": "J2CRBC",
+        "MCV": "J2CMCV",
+        "HbA1c": "J2CHBA1C",
+        "adjusted": "J2BHA1CA",
+        "age": "J2CAGE",
+        "sex": "J1SQ1"
+      },
+      "labels": {
+        "Hb": "Tokyo Lab Anemia: Hemoglobin (HGB)",
+        "RBC": "Tokyo Lab Anemia: Red Blood Cell Count",
+        "MCV": "Tokyo Lab Anemia: Mean Cell Volume (MCV)",
+        "HbA1c": "Tokyo Lab Diabetes: Hemoglobin A1c (%)",
+        "adjusted": "Tokyo Lab Diabetes: MIDUS adjusted Hemoglobin A1c (%)",
+        "age": "Age at Clinic Visit",
+        "sex": "Gender"
+      },
+      "RBC_conversion": "divide by 100, provisional"
+    },
+    {
+      "dataset": "MIDJA",
+      "period": "Wave 2",
+      "file": "MIDJA 2_Biomarker_Public_N=328_10-06-2016.sav",
+      "sha256": "f96c32c846959330bdc58b017637e275b244aff706c07f4ff2b4d01cadb386ba",
+      "fields": {
+        "Hb": "K2CHGB",
+        "RBC": "K2CRBC",
+        "MCV": "K2CMCV",
+        "HbA1c": "K2CHBA1C",
+        "adjusted": "K2BHA1CA",
+        "age": "K2CAGE",
+        "sex": "K2CSEX"
+      },
+      "labels": {
+        "Hb": "Tokyo Lab: Hemoglobin (HGB)",
+        "RBC": "Tokyo Lab: Red Blood Cell Count",
+        "MCV": "Tokyo Lab: Mean Cell Volume (MCV)",
+        "HbA1c": "Tokyo Lab: Hemoglobin A1c (%)",
+        "adjusted": "MIDUS Adjusted Tokyo Lab: Hemoglobin A1c (%)",
+        "age": "Age at Clinic Visit",
+        "sex": "Gender"
+      },
+      "RBC_conversion": "divide by 100, provisional"
+    }
+  ],
+  "errors": 0,
+  "analysis_confirmatory": false,
+  "notes": [
+    "Physiology-only samples. MIDUS/MIDJA unweighted base, no survey representativeness. NHANES/KNHANES candidate survey weights only in standardized mode.",
+    "Equal population, equal period weights; average within-period covariance, not covariance of pooled participant rows. MIDJA Wave 2 excluded from training; overlaps Wave 1.",
+    "LOPO scaling estimated from training populations only. Fixed CCA rank min(2,p,q); no biological rank claim.",
+    "MIDJA RBC /100 provisional; alternative assay scenario combines MIDJA adjusted HbA1c with hypothetical Korean post-2021 conversion; neither establishes comparability.",
+    "NHANES inherited eligibility, KNHANES candidate fasting/pregnancy screening, MIDUS/MIDJA biomarker-file eligibility; not equivalent confirmed fasting or pregnancy rules.",
+    "Case bootstrap stratified by age-sex, not design adjusted; MIDJA wave-specific intervals marginal, not joint inference. Random controls are descriptive ambient Haar benchmarks, not significance tests.",
+    "PCA covariance consensus and projector consensus are distinct; high rank similarity can arise geometrically. No all-four shared panel, no phenotype or clinical inference."
+  ]
+}

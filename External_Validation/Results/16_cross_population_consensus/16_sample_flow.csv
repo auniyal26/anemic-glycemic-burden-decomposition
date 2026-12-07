@@ -1,0 +1,109 @@
+﻿panel,scenario,mode,dataset,period,n,effective_n,status
+HG6,recorded,unweighted,NHANES,2005–2008,2294,2293.999999999992,ok
+HG6,recorded,unweighted,NHANES,2009–2018,6637,6637.0000000000055,ok
+HG6,recorded,unweighted,NHANES,2021–2023,1806,1806.0000000000043,ok
+HG6,recorded,unweighted,KNHANES,2019,3710,3710.0000000000123,ok
+HG6,recorded,unweighted,KNHANES,2020,3497,3497.000000000002,ok
+HG6,recorded,unweighted,KNHANES,2021,3419,3418.999999999987,ok
+HG6,recorded,age_sex_candidate_weighted,NHANES,2005–2008,2294,1457.2887864261595,ok
+HG6,recorded,age_sex_candidate_weighted,NHANES,2009–2018,6637,3221.4832513059105,ok
+HG6,recorded,age_sex_candidate_weighted,NHANES,2021–2023,1806,1079.9308396712734,ok
+HG6,recorded,age_sex_candidate_weighted,KNHANES,2019,3710,2777.3688599280968,ok
+HG6,recorded,age_sex_candidate_weighted,KNHANES,2020,3497,2524.5437418410133,ok
+HG6,recorded,age_sex_candidate_weighted,KNHANES,2021,3419,2493.709589245506,ok
+HG5,recorded,unweighted,NHANES,2005–2008,2326,2325.9999999999995,ok
+HG5,recorded,unweighted,NHANES,2009–2018,6801,6801.000000000017,ok
+HG5,recorded,unweighted,NHANES,2021–2023,1904,1903.999999999989,ok
+HG5,recorded,unweighted,KNHANES,2019,3713,3712.9999999999905,ok
+HG5,recorded,unweighted,KNHANES,2020,3497,3497.000000000002,ok
+HG5,recorded,unweighted,KNHANES,2021,3419,3418.999999999987,ok
+HG5,recorded,unweighted,KNHANES,2022,3178,3177.9999999999786,ok
+HG5,recorded,unweighted,KNHANES,2023,3660,3659.9999999999936,ok
+HG5,recorded,unweighted,KNHANES,2024,3641,3641.000000000023,ok
+HG5,recorded,age_sex_candidate_weighted,NHANES,2005–2008,2326,1475.344853345421,ok
+HG5,recorded,age_sex_candidate_weighted,NHANES,2009–2018,6801,3293.0090202171796,ok
+HG5,recorded,age_sex_candidate_weighted,NHANES,2021–2023,1904,1131.093949229237,ok
+HG5,recorded,age_sex_candidate_weighted,KNHANES,2019,3713,2779.8842600956577,ok
+HG5,recorded,age_sex_candidate_weighted,KNHANES,2020,3497,2524.5437418410133,ok
+HG5,recorded,age_sex_candidate_weighted,KNHANES,2021,3419,2493.709589245506,ok
+HG5,recorded,age_sex_candidate_weighted,KNHANES,2022,3178,2269.514641338217,ok
+HG5,recorded,age_sex_candidate_weighted,KNHANES,2023,3660,2861.5420140345564,ok
+HG5,recorded,age_sex_candidate_weighted,KNHANES,2024,3641,2866.471726928104,ok
+HG4,recorded,unweighted,NHANES,2005–2008,2326,2325.9999999999995,ok
+HG4,recorded,unweighted,NHANES,2009–2018,6801,6801.000000000017,ok
+HG4,recorded,unweighted,NHANES,2021–2023,1904,1903.999999999989,ok
+HG4,recorded,unweighted,KNHANES,2019,3713,3712.9999999999905,ok
+HG4,recorded,unweighted,KNHANES,2020,3497,3497.000000000002,ok
+HG4,recorded,unweighted,KNHANES,2021,3419,3418.999999999987,ok
+HG4,recorded,unweighted,KNHANES,2022,3178,3177.9999999999786,ok
+HG4,recorded,unweighted,KNHANES,2023,3660,3659.9999999999936,ok
+HG4,recorded,unweighted,KNHANES,2024,3642,3641.9999999999814,ok
+HG4,recorded,unweighted,MIDJA,Wave 1,286,285.9999999999999,ok
+HG4,recorded,unweighted,MIDJA,Wave 2,242,241.99999999999983,ok
+HG4,recorded,age_sex_candidate_weighted,NHANES,2005–2008,2326,1475.344853345421,ok
+HG4,recorded,age_sex_candidate_weighted,NHANES,2009–2018,6801,3293.0090202171796,ok
+HG4,recorded,age_sex_candidate_weighted,NHANES,2021–2023,1904,1131.093949229237,ok
+HG4,recorded,age_sex_candidate_weighted,KNHANES,2019,3713,2779.8842600956577,ok
+HG4,recorded,age_sex_candidate_weighted,KNHANES,2020,3497,2524.5437418410133,ok
+HG4,recorded,age_sex_candidate_weighted,KNHANES,2021,3419,2493.709589245506,ok
+HG4,recorded,age_sex_candidate_weighted,KNHANES,2022,3178,2269.514641338217,ok
+HG4,recorded,age_sex_candidate_weighted,KNHANES,2023,3660,2861.5420140345564,ok
+HG4,recorded,age_sex_candidate_weighted,KNHANES,2024,3642,2867.950306857275,ok
+HG4,recorded,age_sex_candidate_weighted,MIDJA,Wave 1,286,253.30950081411697,ok
+HG4,recorded,age_sex_candidate_weighted,MIDJA,Wave 2,242,219.05567529025782,ok
+G3,recorded,unweighted,NHANES,2005–2008,2300,2300.0,ok
+G3,recorded,unweighted,NHANES,2009–2018,6653,6653.000000000001,ok
+G3,recorded,unweighted,NHANES,2021–2023,1812,1812.0000000000007,ok
+G3,recorded,unweighted,KNHANES,2019,3710,3710.0000000000123,ok
+G3,recorded,unweighted,KNHANES,2020,3497,3497.000000000002,ok
+G3,recorded,unweighted,KNHANES,2021,3419,3418.999999999987,ok
+G3,recorded,unweighted,MIDUS,Core M2,1069,1068.9999999999984,ok
+G3,recorded,unweighted,MIDUS,Refresher MR1,645,645.0000000000013,ok
+G3,recorded,age_sex_candidate_weighted,NHANES,2005–2008,2300,1459.697538731095,ok
+G3,recorded,age_sex_candidate_weighted,NHANES,2009–2018,6653,3229.8518642171416,ok
+G3,recorded,age_sex_candidate_weighted,NHANES,2021–2023,1812,1082.5458586130026,ok
+G3,recorded,age_sex_candidate_weighted,KNHANES,2019,3710,2777.3688599280968,ok
+G3,recorded,age_sex_candidate_weighted,KNHANES,2020,3497,2524.5437418410133,ok
+G3,recorded,age_sex_candidate_weighted,KNHANES,2021,3419,2493.709589245506,ok
+G3,recorded,age_sex_candidate_weighted,MIDUS,Core M2,1069,1032.8592733148016,ok
+G3,recorded,age_sex_candidate_weighted,MIDUS,Refresher MR1,645,601.369713398925,ok
+HG5,alternative_HbA1c,unweighted,NHANES,2005–2008,2326,2325.9999999999995,ok
+HG5,alternative_HbA1c,unweighted,NHANES,2009–2018,6801,6801.000000000017,ok
+HG5,alternative_HbA1c,unweighted,NHANES,2021–2023,1904,1903.999999999989,ok
+HG5,alternative_HbA1c,unweighted,KNHANES,2019,3713,3712.9999999999905,ok
+HG5,alternative_HbA1c,unweighted,KNHANES,2020,3497,3497.000000000002,ok
+HG5,alternative_HbA1c,unweighted,KNHANES,2021,3419,3418.999999999987,ok
+HG5,alternative_HbA1c,unweighted,KNHANES,2022,3178,3177.9999999999786,ok
+HG5,alternative_HbA1c,unweighted,KNHANES,2023,3660,3659.9999999999936,ok
+HG5,alternative_HbA1c,unweighted,KNHANES,2024,3641,3641.000000000023,ok
+HG5,alternative_HbA1c,age_sex_candidate_weighted,NHANES,2005–2008,2326,1475.344853345421,ok
+HG5,alternative_HbA1c,age_sex_candidate_weighted,NHANES,2009–2018,6801,3293.0090202171796,ok
+HG5,alternative_HbA1c,age_sex_candidate_weighted,NHANES,2021–2023,1904,1131.093949229237,ok
+HG5,alternative_HbA1c,age_sex_candidate_weighted,KNHANES,2019,3713,2779.8842600956577,ok
+HG5,alternative_HbA1c,age_sex_candidate_weighted,KNHANES,2020,3497,2524.5437418410133,ok
+HG5,alternative_HbA1c,age_sex_candidate_weighted,KNHANES,2021,3419,2493.709589245506,ok
+HG5,alternative_HbA1c,age_sex_candidate_weighted,KNHANES,2022,3178,2269.514641338217,ok
+HG5,alternative_HbA1c,age_sex_candidate_weighted,KNHANES,2023,3660,2861.5420140345564,ok
+HG5,alternative_HbA1c,age_sex_candidate_weighted,KNHANES,2024,3641,2866.471726928104,ok
+HG4,alternative_HbA1c,unweighted,NHANES,2005–2008,2326,2325.9999999999995,ok
+HG4,alternative_HbA1c,unweighted,NHANES,2009–2018,6801,6801.000000000017,ok
+HG4,alternative_HbA1c,unweighted,NHANES,2021–2023,1904,1903.999999999989,ok
+HG4,alternative_HbA1c,unweighted,KNHANES,2019,3713,3712.9999999999905,ok
+HG4,alternative_HbA1c,unweighted,KNHANES,2020,3497,3497.000000000002,ok
+HG4,alternative_HbA1c,unweighted,KNHANES,2021,3419,3418.999999999987,ok
+HG4,alternative_HbA1c,unweighted,KNHANES,2022,3178,3177.9999999999786,ok
+HG4,alternative_HbA1c,unweighted,KNHANES,2023,3660,3659.9999999999936,ok
+HG4,alternative_HbA1c,unweighted,KNHANES,2024,3642,3641.9999999999814,ok
+HG4,alternative_HbA1c,unweighted,MIDJA,Wave 1,286,285.9999999999999,ok
+HG4,alternative_HbA1c,unweighted,MIDJA,Wave 2,242,241.99999999999983,ok
+HG4,alternative_HbA1c,age_sex_candidate_weighted,NHANES,2005–2008,2326,1475.344853345421,ok
+HG4,alternative_HbA1c,age_sex_candidate_weighted,NHANES,2009–2018,6801,3293.0090202171796,ok
+HG4,alternative_HbA1c,age_sex_candidate_weighted,NHANES,2021–2023,1904,1131.093949229237,ok
+HG4,alternative_HbA1c,age_sex_candidate_weighted,KNHANES,2019,3713,2779.8842600956577,ok
+HG4,alternative_HbA1c,age_sex_candidate_weighted,KNHANES,2020,3497,2524.5437418410133,ok
+HG4,alternative_HbA1c,age_sex_candidate_weighted,KNHANES,2021,3419,2493.709589245506,ok
+HG4,alternative_HbA1c,age_sex_candidate_weighted,KNHANES,2022,3178,2269.514641338217,ok
+HG4,alternative_HbA1c,age_sex_candidate_weighted,KNHANES,2023,3660,2861.5420140345564,ok
+HG4,alternative_HbA1c,age_sex_candidate_weighted,KNHANES,2024,3642,2867.950306857275,ok
+HG4,alternative_HbA1c,age_sex_candidate_weighted,MIDJA,Wave 1,286,253.30950081411697,ok
+HG4,alternative_HbA1c,age_sex_candidate_weighted,MIDJA,Wave 2,242,219.05567529025782,ok

@@ -1,0 +1,119 @@
+﻿dataset,period,status,panel,scenario,mode
+KNHANES,2019,CRP not present,,,
+KNHANES,2020,CRP not present,,,
+KNHANES,2021,CRP not present,,,
+KNHANES,2022,HE_hsCRP; positive numeric observations only,,,
+KNHANES,2023,HE_hsCRP; positive numeric observations only,,,
+KNHANES,2024,HE_hsCRP; positive numeric observations only,,,
+MIDUS,Core M2,no harmonised CRP field audited; geometry only,,,
+MIDUS,Refresher MR1,no harmonised CRP field audited; geometry only,,,
+MIDJA,Wave 1,no harmonised CRP field audited; geometry only,,,
+MIDJA,Wave 2,no harmonised CRP field audited; geometry only,,,
+NHANES,2005–2008,ok,HG6,recorded,unweighted
+NHANES,2009–2018,CRP source unavailable,HG6,recorded,unweighted
+NHANES,2021–2023,ok,HG6,recorded,unweighted
+KNHANES,2019,CRP source unavailable,HG6,recorded,unweighted
+KNHANES,2020,CRP source unavailable,HG6,recorded,unweighted
+KNHANES,2021,CRP source unavailable,HG6,recorded,unweighted
+NHANES,2005–2008,ok,HG6,recorded,age_sex_candidate_weighted
+NHANES,2009–2018,CRP source unavailable,HG6,recorded,age_sex_candidate_weighted
+NHANES,2021–2023,ok,HG6,recorded,age_sex_candidate_weighted
+KNHANES,2019,CRP source unavailable,HG6,recorded,age_sex_candidate_weighted
+KNHANES,2020,CRP source unavailable,HG6,recorded,age_sex_candidate_weighted
+KNHANES,2021,CRP source unavailable,HG6,recorded,age_sex_candidate_weighted
+NHANES,2005–2008,ok,HG5,recorded,unweighted
+NHANES,2009–2018,CRP source unavailable,HG5,recorded,unweighted
+NHANES,2021–2023,ok,HG5,recorded,unweighted
+KNHANES,2019,CRP source unavailable,HG5,recorded,unweighted
+KNHANES,2020,CRP source unavailable,HG5,recorded,unweighted
+KNHANES,2021,CRP source unavailable,HG5,recorded,unweighted
+KNHANES,2022,ok,HG5,recorded,unweighted
+KNHANES,2023,ok,HG5,recorded,unweighted
+KNHANES,2024,ok,HG5,recorded,unweighted
+NHANES,2005–2008,ok,HG5,recorded,age_sex_candidate_weighted
+NHANES,2009–2018,CRP source unavailable,HG5,recorded,age_sex_candidate_weighted
+NHANES,2021–2023,ok,HG5,recorded,age_sex_candidate_weighted
+KNHANES,2019,CRP source unavailable,HG5,recorded,age_sex_candidate_weighted
+KNHANES,2020,CRP source unavailable,HG5,recorded,age_sex_candidate_weighted
+KNHANES,2021,CRP source unavailable,HG5,recorded,age_sex_candidate_weighted
+KNHANES,2022,ok,HG5,recorded,age_sex_candidate_weighted
+KNHANES,2023,ok,HG5,recorded,age_sex_candidate_weighted
+KNHANES,2024,ok,HG5,recorded,age_sex_candidate_weighted
+NHANES,2005–2008,ok,HG4,recorded,unweighted
+NHANES,2009–2018,CRP source unavailable,HG4,recorded,unweighted
+NHANES,2021–2023,ok,HG4,recorded,unweighted
+KNHANES,2019,CRP source unavailable,HG4,recorded,unweighted
+KNHANES,2020,CRP source unavailable,HG4,recorded,unweighted
+KNHANES,2021,CRP source unavailable,HG4,recorded,unweighted
+KNHANES,2022,ok,HG4,recorded,unweighted
+KNHANES,2023,ok,HG4,recorded,unweighted
+KNHANES,2024,ok,HG4,recorded,unweighted
+MIDJA,Wave 1,CRP source unavailable,HG4,recorded,unweighted
+MIDJA,Wave 2,CRP source unavailable,HG4,recorded,unweighted
+NHANES,2005–2008,ok,HG4,recorded,age_sex_candidate_weighted
+NHANES,2009–2018,CRP source unavailable,HG4,recorded,age_sex_candidate_weighted
+NHANES,2021–2023,ok,HG4,recorded,age_sex_candidate_weighted
+KNHANES,2019,CRP source unavailable,HG4,recorded,age_sex_candidate_weighted
+KNHANES,2020,CRP source unavailable,HG4,recorded,age_sex_candidate_weighted
+KNHANES,2021,CRP source unavailable,HG4,recorded,age_sex_candidate_weighted
+KNHANES,2022,ok,HG4,recorded,age_sex_candidate_weighted
+KNHANES,2023,ok,HG4,recorded,age_sex_candidate_weighted
+KNHANES,2024,ok,HG4,recorded,age_sex_candidate_weighted
+MIDJA,Wave 1,CRP source unavailable,HG4,recorded,age_sex_candidate_weighted
+MIDJA,Wave 2,CRP source unavailable,HG4,recorded,age_sex_candidate_weighted
+NHANES,2005–2008,ok,G3,recorded,unweighted
+NHANES,2009–2018,CRP source unavailable,G3,recorded,unweighted
+NHANES,2021–2023,ok,G3,recorded,unweighted
+KNHANES,2019,CRP source unavailable,G3,recorded,unweighted
+KNHANES,2020,CRP source unavailable,G3,recorded,unweighted
+KNHANES,2021,CRP source unavailable,G3,recorded,unweighted
+MIDUS,Core M2,CRP source unavailable,G3,recorded,unweighted
+MIDUS,Refresher MR1,CRP source unavailable,G3,recorded,unweighted
+NHANES,2005–2008,ok,G3,recorded,age_sex_candidate_weighted
+NHANES,2009–2018,CRP source unavailable,G3,recorded,age_sex_candidate_weighted
+NHANES,2021–2023,ok,G3,recorded,age_sex_candidate_weighted
+KNHANES,2019,CRP source unavailable,G3,recorded,age_sex_candidate_weighted
+KNHANES,2020,CRP source unavailable,G3,recorded,age_sex_candidate_weighted
+KNHANES,2021,CRP source unavailable,G3,recorded,age_sex_candidate_weighted
+MIDUS,Core M2,CRP source unavailable,G3,recorded,age_sex_candidate_weighted
+MIDUS,Refresher MR1,CRP source unavailable,G3,recorded,age_sex_candidate_weighted
+NHANES,2005–2008,ok,HG5,alternative_HbA1c,unweighted
+NHANES,2009–2018,CRP source unavailable,HG5,alternative_HbA1c,unweighted
+NHANES,2021–2023,ok,HG5,alternative_HbA1c,unweighted
+KNHANES,2019,CRP source unavailable,HG5,alternative_HbA1c,unweighted
+KNHANES,2020,CRP source unavailable,HG5,alternative_HbA1c,unweighted
+KNHANES,2021,CRP source unavailable,HG5,alternative_HbA1c,unweighted
+KNHANES,2022,ok,HG5,alternative_HbA1c,unweighted
+KNHANES,2023,ok,HG5,alternative_HbA1c,unweighted
+KNHANES,2024,ok,HG5,alternative_HbA1c,unweighted
+NHANES,2005–2008,ok,HG5,alternative_HbA1c,age_sex_candidate_weighted
+NHANES,2009–2018,CRP source unavailable,HG5,alternative_HbA1c,age_sex_candidate_weighted
+NHANES,2021–2023,ok,HG5,alternative_HbA1c,age_sex_candidate_weighted
+KNHANES,2019,CRP source unavailable,HG5,alternative_HbA1c,age_sex_candidate_weighted
+KNHANES,2020,CRP source unavailable,HG5,alternative_HbA1c,age_sex_candidate_weighted
+KNHANES,2021,CRP source unavailable,HG5,alternative_HbA1c,age_sex_candidate_weighted
+KNHANES,2022,ok,HG5,alternative_HbA1c,age_sex_candidate_weighted
+KNHANES,2023,ok,HG5,alternative_HbA1c,age_sex_candidate_weighted
+KNHANES,2024,ok,HG5,alternative_HbA1c,age_sex_candidate_weighted
+NHANES,2005–2008,ok,HG4,alternative_HbA1c,unweighted
+NHANES,2009–2018,CRP source unavailable,HG4,alternative_HbA1c,unweighted
+NHANES,2021–2023,ok,HG4,alternative_HbA1c,unweighted
+KNHANES,2019,CRP source unavailable,HG4,alternative_HbA1c,unweighted
+KNHANES,2020,CRP source unavailable,HG4,alternative_HbA1c,unweighted
+KNHANES,2021,CRP source unavailable,HG4,alternative_HbA1c,unweighted
+KNHANES,2022,ok,HG4,alternative_HbA1c,unweighted
+KNHANES,2023,ok,HG4,alternative_HbA1c,unweighted
+KNHANES,2024,ok,HG4,alternative_HbA1c,unweighted
+MIDJA,Wave 1,CRP source unavailable,HG4,alternative_HbA1c,unweighted
+MIDJA,Wave 2,CRP source unavailable,HG4,alternative_HbA1c,unweighted
+NHANES,2005–2008,ok,HG4,alternative_HbA1c,age_sex_candidate_weighted
+NHANES,2009–2018,CRP source unavailable,HG4,alternative_HbA1c,age_sex_candidate_weighted
+NHANES,2021–2023,ok,HG4,alternative_HbA1c,age_sex_candidate_weighted
+KNHANES,2019,CRP source unavailable,HG4,alternative_HbA1c,age_sex_candidate_weighted
+KNHANES,2020,CRP source unavailable,HG4,alternative_HbA1c,age_sex_candidate_weighted
+KNHANES,2021,CRP source unavailable,HG4,alternative_HbA1c,age_sex_candidate_weighted
+KNHANES,2022,ok,HG4,alternative_HbA1c,age_sex_candidate_weighted
+KNHANES,2023,ok,HG4,alternative_HbA1c,age_sex_candidate_weighted
+KNHANES,2024,ok,HG4,alternative_HbA1c,age_sex_candidate_weighted
+MIDJA,Wave 1,CRP source unavailable,HG4,alternative_HbA1c,age_sex_candidate_weighted
+MIDJA,Wave 2,CRP source unavailable,HG4,alternative_HbA1c,age_sex_candidate_weighted

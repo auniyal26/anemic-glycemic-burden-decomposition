@@ -1,0 +1,28 @@
+﻿year,file,member,concept,variable,label,match,status
+2019,HN19_SUP+(2).zip,HN19_SUP.sav,ID,ID,개인아이디,name_candidate,unlinked
+2019,HN19_SUP+(2).zip,HN19_SUP.sav,Weight_other,wt_hs,가구조사 가중치,label_review,unlinked
+2019,HN19_SUP+(2).zip,HN19_SUP.sav,Weight_other,wt_itvex,"건강설문,검진조사 가중치",label_review,unlinked
+2019,HN19_SUP+(2).zip,HN19_SUP.sav,Weight_other,wt_oe,구강검진검사 가중치,label_review,unlinked
+2019,HN19_SUP+(2).zip,HN19_SUP.sav,Weight_other,wt_ex1,이비인후검사 가중치,label_review,unlinked
+2019,HN19_SUP+(2).zip,HN19_SUP.sav,Weight_other,wt_ige,알레르겐검사 가중치,label_review,unlinked
+2019,HN19_SUP+(2).zip,HN19_SUP.sav,Weight_other,wt_pft,폐기능조사 가중치,label_review,unlinked
+2019,HN19_SUP+(2).zip,HN19_SUP.sav,Weight_other,wt_ntr,영양조사 가중치,label_review,unlinked
+2019,HN19_SUP+(2).zip,HN19_SUP.sav,Weight_other,wt_tot,"건강설문,검진,영양조사 가중치",label_review,unlinked
+2019,HN19_SUP+(2).zip,HN19_SUP.sav,Weight_other,wt_oent,"구강검진,영양검사 가중치",label_review,unlinked
+2019,HN19_SUP+(2).zip,HN19_SUP.sav,Weight_other,wt_pfnt,"폐기능,영양조사 가중치",label_review,unlinked
+2019,HN19_SUP+(2).zip,HN19_SUP.sav,Weight_other,wt_ex1nt,"이비인후,영양검사 가중치",label_review,unlinked
+2019,HN19_SUP+(2).zip,HN19_SUP.sav,Weight_other,wt_igent,알레르겐검사 & 영양조사 가중치,label_review,unlinked
+2020,HN20_SUP+(2).zip,HN20_SUP.sav,ID,ID,개인아이디,name_candidate,unlinked
+2020,HN20_SUP+(2).zip,HN20_SUP.sav,Weight_other,wt_hs,가구조사 가중치,label_review,unlinked
+2020,HN20_SUP+(2).zip,HN20_SUP.sav,Weight_other,wt_itvex,"건강설문,검진조사 가중치",label_review,unlinked
+2020,HN20_SUP+(2).zip,HN20_SUP.sav,Weight_other,wt_oe,구강검진검사 가중치,label_review,unlinked
+2020,HN20_SUP+(2).zip,HN20_SUP.sav,Weight_other,wt_ntr,영양조사 가중치,label_review,unlinked
+2020,HN20_SUP+(2).zip,HN20_SUP.sav,Weight_other,wt_tot,"건강설문,검진,영양조사 가중치",label_review,unlinked
+2020,HN20_SUP+(2).zip,HN20_SUP.sav,Weight_other,wt_oent,"구강검진,영양 가중치",label_review,unlinked
+2021,HN21_SUP+(2).zip,HN21_SUP.sav,ID,ID,개인아이디,name_candidate,unlinked
+2021,HN21_SUP+(2).zip,HN21_SUP.sav,Weight_other,wt_hs,가구조사 가중치,label_review,unlinked
+2021,HN21_SUP+(2).zip,HN21_SUP.sav,Weight_other,wt_itvex,"건강설문,검진조사 가중치",label_review,unlinked
+2021,HN21_SUP+(2).zip,HN21_SUP.sav,Weight_other,wt_oe,구강검진검사 가중치,label_review,unlinked
+2021,HN21_SUP+(2).zip,HN21_SUP.sav,Weight_other,wt_ntr,영양조사 가중치,label_review,unlinked
+2021,HN21_SUP+(2).zip,HN21_SUP.sav,Weight_other,wt_tot,"건강설문,검진,영양조사 가중치",label_review,unlinked
+2021,HN21_SUP+(2).zip,HN21_SUP.sav,Weight_other,wt_oent,"구강검진,영양 가중치",label_review,unlinked

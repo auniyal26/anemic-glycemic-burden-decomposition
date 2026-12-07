@@ -1,0 +1,513 @@
+﻿year,file,member,concept,variable,label,format,missing_ranges,value_labels,name_match,selected_for_screening
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Hb,HE_DM_HbA1c,당뇨병(당화혈색소 포함) 유병여부(19세이상),F1.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Hb,HE_HB,헤모글로빈,F8.1,[],{},True,True
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Hb,HE_HbA1c,당화혈색소,F8.1,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Hb,HE_MCH,평균적혈구혈색소량,F8.1,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Hb,HE_MCHC,평균적혈구혈색소농도,F8.1,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,RBC,HE_RBC,적혈구,F8.2,[],{},True,True
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,MCV,HE_MCV,평균적혈구용적,F8.1,[],{},True,True
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,HbA1c,HE_DM_HbA1c,당뇨병(당화혈색소 포함) 유병여부(19세이상),F1.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,HbA1c,HE_HbA1c,당화혈색소,F8.1,[],{},True,True
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,FPG,HE_glu,공복혈당,F8.0,[],{},True,True
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Insulin,DE1_31,당뇨병혈당관리치료_인슐린 주사,F1.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Insulin,HE_insulin,인슐린,F8.1,[],{},True,True
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Insulin,HE_insulin_etc,인슐린 장비분석범위,A30,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Age,age,만나이,F3.0,[],{},True,True
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Sex,sex,성별,F1.0,[],{},True,True
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,BMI,HE_BMI,체질량지수,F12.1,[],{},True,True
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,BMI,HE_BMI_pct,소아청소년 체질량지수 백분위수(2-18세),F1.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Pregnancy,HE_dprg,임신개월수,F2.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Pregnancy,HE_prg,임신여부,F1.0,[],{},True,True
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Pregnancy,LW_pr,(만15세이상)임신경험여부,F1.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Pregnancy,LW_pr_1,(만15세이상)임신횟수,F3.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Pregnancy,N_PRG,임신 및 수유 여부(가임기여성),F8.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Fasting_hours,HE_fst,공복시간,F2.0,[],{},True,True
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Creatinine,HE_Ucrea,요크레아티닌,F8.1,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Creatinine,HE_crea,혈중크레아티닌,F8.2,[],{},True,True
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Education,CH2_1,(소아) 교육수준 - 학력,F1.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Education,EC_pedu_1,(성인) 유년기환경 : 아버지 교육수준,F2.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Education,EC_pedu_2,(성인) 유년기환경 : 어머니 교육수준,F2.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Education,edu,교육수준 재분류 코드,F1.0,[],{},True,True
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Education,educ,교육수준 - 학력,F2.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Education,graduat,교육수준 - 졸업여부,F1.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Income,ainc,월평균 가구총소득,F6.0,[],{},True,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Income,ho_incm,소득4분위수(가구),F1.0,[],{},True,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Income,incm,소득4분위수(개인),F1.0,[],{},True,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Smoking,BS3_1,(성인) 현재흡연 여부,F1.0,[],{},True,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Smoking,BS3_2,(성인) 현재흡연자 하루 평균 흡연량,F3.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Smoking,sm_presnt,현재흡연율,F1.0,[],{},True,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Diabetes,DE1_3,당뇨병혈당관리치료여부,F1.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Diabetes,DE1_31,당뇨병혈당관리치료_인슐린 주사,F1.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Diabetes,DE1_32,당뇨병혈당관리치료_당뇨병약,F1.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Diabetes,DE1_33,당뇨병혈당관리치료_비약물 요법,F1.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Diabetes,DE1_34,당뇨병혈당관리치료_기타,F1.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Diabetes,DE1_35,당뇨병혈당관리치료_기타상세,A150,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Diabetes,DE1_ag,당뇨병 진단시기,F3.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Diabetes,DE1_dg,당뇨병 의사진단여부,F1.0,[],{},True,True
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Diabetes,DE1_pr,당뇨병 현재 유병 여부,F1.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Diabetes,DE1_pt,당뇨병 치료,F1.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Diabetes,HE_DM_HbA1c,당뇨병(당화혈색소 포함) 유병여부(19세이상),F1.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Diabetes,HE_DMdr,검진당일 당뇨병 약 복용 여부,F1.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Diabetes,HE_DMfh1,당뇨병 의사진단 여부(부),F1.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Diabetes,HE_DMfh2,당뇨병 의사진단 여부(모),F1.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Diabetes,HE_DMfh3,당뇨병 의사진단 여부(형제자매),F1.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Diabetes,LQ4_07,(성인) 활동제한 사유: 당뇨병,F1.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Depression_other,BP5,2주이상 연속 우울감 여부,F1.0,[],{},True,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Depression_other,BP6_10,1년간 자살 생각 여부,F1.0,[],{},True,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Depression_other,DF2_ag,우울증 진단시기,F3.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Depression_other,DF2_dg,우울증 의사진단여부,F1.0,[],{},True,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Depression_other,DF2_pr,우울증 현재 유병 여부,F1.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Depression_other,DF2_pt,우울증 치료,F1.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Depression_other,LQ4_15,활동제한 사유 : 우울/불안/정서상 문제,F1.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Depression_other,LQ_5EQL,EuroQoL : 불안/우울,F1.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Depression_other,LQ_5HT,HINT-8 : 우울,F1.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,ID,ID,개인아이디,A30,[],{},True,True
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Stratum,kstrata,분산추정 층,F3.0,[],{},True,True
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,PSU,psu,조사구번호,A12,[],{},True,True
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Weight_interview_exam,wt_itvex,"건강설문,검진조사 가중치",F8.0,[],{},True,True
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Weight_interview_exam,wt_tot,"건강설문,검진,영양조사 가중치",F8.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Weight_exam,wt_itvex,"건강설문,검진조사 가중치",F8.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Weight_exam,wt_oe,구강검진검사 가중치,F8.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Weight_exam,wt_oent,"구강검진,영양검사 가중치",F8.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Weight_exam,wt_tot,"건강설문,검진,영양조사 가중치",F8.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Weight_other,wt_ex1,이비인후검사 가중치,F8.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Weight_other,wt_ex1nt,"이비인후,영양검사 가중치",F8.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Weight_other,wt_hs,가구조사 가중치,F8.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Weight_other,wt_ige,알레르겐검사 가중치,F8.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Weight_other,wt_igent,알레르겐검사 & 영양조사 가중치,F8.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Weight_other,wt_itvex,"건강설문,검진조사 가중치",F8.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Weight_other,wt_ntr,영양조사 가중치,F8.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Weight_other,wt_oe,구강검진검사 가중치,F8.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Weight_other,wt_oent,"구강검진,영양검사 가중치",F8.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Weight_other,wt_pfnt,"폐기능,영양조사 가중치",F8.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Weight_other,wt_pft,폐기능조사 가중치,F8.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Weight_other,wt_tot,"건강설문,검진,영양조사 가중치",F8.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Retinal,DE1_4,안저검사,F1.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Retinal,DH7_ag,당뇨망막병증 진단시기,F3.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Retinal,DH7_dg,당뇨망막병증 의사진단 여부,F8.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Retinal,DH7_pr,당뇨망막병증 현재 유병 여부,F8.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Retinal,DH7_pt,당뇨망막병증 치료,F8.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Retinal,E_DM,당뇨망막병증 유병여부,F1.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Retinal,E_DM_l,당뇨망막병증 상세_좌안,F1.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Retinal,E_DM_r,당뇨망막병증 상세_우안,F1.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Retinal,E_EM,망막전막(황반부) 유병여부,F1.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Retinal,E_EM_l,망막전막(황반부) 유병여부_좌안,F1.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Retinal,E_EM_r,망막전막(황반부) 유병여부_우안,F1.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Retinal,E_NMRC_l,무산동 안저검사 여부_좌안,F1.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Retinal,E_NMRC_r,무산동 안저검사 여부_우안,F1.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Retinal,E_RVO,망막정맥폐쇄 유병여부,F1.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Retinal,E_RVO_l,망막정맥폐쇄 상세_좌안,F1.0,[],{},False,False
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Retinal,E_RVO_r,망막정맥폐쇄 상세_우안,F1.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Hb,HE_DM_HbA1c,당뇨병(당화혈색소 포함) 유병여부(19세이상),F1.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Hb,HE_HB,헤모글로빈,F8.1,[],{},True,True
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Hb,HE_HbA1c,당화혈색소,F8.1,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Hb,HE_MCH,평균적혈구혈색소량,F8.1,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Hb,HE_MCHC,평균적혈구혈색소농도,F8.1,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,RBC,HE_RBC,적혈구,F8.2,[],{},True,True
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,MCV,HE_MCV,평균적혈구용적,F8.1,[],{},True,True
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,HbA1c,HE_DM_HbA1c,당뇨병(당화혈색소 포함) 유병여부(19세이상),F1.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,HbA1c,HE_HbA1c,당화혈색소,F8.1,[],{},True,True
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,FPG,HE_glu,공복혈당,F8.0,[],{},True,True
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Insulin,DE1_31,당뇨병혈당관리치료: 인슐린 주사,F1.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Insulin,HE_insulin,인슐린,F8.1,[],{},True,True
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Insulin,HE_insulin_etc,인슐린 장비분석범위,A30,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Age,age,만나이,F3.0,[],{},True,True
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Sex,sex,성별,F1.0,[],{},True,True
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,BMI,HE_BMI,체질량지수,F12.1,[],{},True,True
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,BMI,HE_BMI_pct,소아청소년 체질량지수 백분위수(2-18세),F1.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Pregnancy,HE_dprg,임신개월수,F2.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Pregnancy,HE_prg,임신여부,F1.0,[],{},True,True
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Pregnancy,LW_pr,(만15세이상) 임신경험여부,F1.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Pregnancy,LW_pr_1,(만15세이상) 임신횟수,F3.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Pregnancy,N_PRG,임신 및 수유 여부(가임기여성),F8.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Fasting_hours,HE_fst,공복시간,F2.0,[],{},True,True
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Creatinine,HE_Ucrea,요중크레아티닌,F8.1,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Creatinine,HE_Ucrea_etc,요중크레아티닌 장비분석범위,A12,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Creatinine,HE_crea,혈중크레아티닌,F8.2,[],{},True,True
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Education,CH2_1,(소아) 교육수준: 학력,F1.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Education,EC_pedu_1,(성인) 유년기환경: 아버지 교육수준,F2.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Education,EC_pedu_2,(성인) 유년기환경: 어머니 교육수준,F2.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Education,edu,교육수준 재분류 코드,F1.0,[],{},True,True
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Education,educ,교육수준: 학력,F2.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Education,graduat,교육수준: 졸업여부,F1.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Income,ainc,월평균 가구총소득,F6.0,[],{},True,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Income,ho_incm,소득4분위수(가구),F1.0,[],{},True,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Income,incm,소득4분위수(개인),F1.0,[],{},True,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Smoking,BS3_1,(성인) 현재 일반담배(궐련) 흡연 여부,F1.0,[],{},True,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Smoking,sm_presnt,현재흡연율,F1.0,[],{},True,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Diabetes,DE1_3,당뇨병혈당관리치료여부,F1.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Diabetes,DE1_31,당뇨병혈당관리치료: 인슐린 주사,F1.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Diabetes,DE1_32,당뇨병혈당관리치료: 당뇨병약,F1.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Diabetes,DE1_33,당뇨병혈당관리치료: 비약물 요법,F1.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Diabetes,DE1_34,당뇨병혈당관리치료: 기타,F1.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Diabetes,DE1_35,당뇨병혈당관리치료: 기타상세,A150,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Diabetes,DE1_ag,당뇨병 진단시기,F3.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Diabetes,DE1_dg,당뇨병 의사진단 여부,F1.0,[],{},True,True
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Diabetes,DE1_pr,당뇨병 현재 유병 여부,F1.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Diabetes,DE1_pt,당뇨병 치료,F1.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Diabetes,HE_DM_HbA1c,당뇨병(당화혈색소 포함) 유병여부(19세이상),F1.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Diabetes,HE_DMdr,검진당일 당뇨병 약 복용 여부,F1.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Diabetes,HE_DMfh1,당뇨병 의사진단 여부(부),F1.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Diabetes,HE_DMfh2,당뇨병 의사진단 여부(모),F1.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Diabetes,HE_DMfh3,당뇨병 의사진단 여부(형제자매),F1.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Diabetes,LQ4_07,(성인) 활동제한 사유: 당뇨병,F1.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Depression_other,BP5,2주이상 연속 우울감 여부,F1.0,[],{},True,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Depression_other,BP6_10,1년간 자살 생각 여부,F1.0,[],{},True,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Depression_other,DF2_ag,우울증 진단시기,F3.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Depression_other,DF2_dg,우울증 의사진단 여부,F1.0,[],{},True,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Depression_other,DF2_pr,우울증 현재 유병 여부,F1.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Depression_other,DF2_pt,우울증 치료,F1.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Depression_other,LQ4_15,활동제한 사유: 우울/불안/정서상 문제,F1.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Depression_other,LQ_5EQL,EuroQoL: 불안/우울,F1.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,ID,ID,개인아이디,A30,[],{},True,True
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Stratum,kstrata,분산추정 층,F3.0,[],{},True,True
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,PSU,psu,조사구번호,A12,[],{},True,True
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Weight_interview_exam,wt_itvex,"건강설문,검진조사 가중치",F8.0,[],{},True,True
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Weight_interview_exam,wt_tot,"건강설문,검진,영양조사 가중치",F8.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Weight_exam,wt_itvex,"건강설문,검진조사 가중치",F8.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Weight_exam,wt_oe,구강검진검사 가중치,F8.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Weight_exam,wt_oent,"구강검진,영양 가중치",F8.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Weight_exam,wt_tot,"건강설문,검진,영양조사 가중치",F8.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Weight_other,wt_hs,가구조사 가중치,F8.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Weight_other,wt_itvex,"건강설문,검진조사 가중치",F8.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Weight_other,wt_ntr,영양조사 가중치,F8.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Weight_other,wt_oe,구강검진검사 가중치,F8.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Weight_other,wt_oent,"구강검진,영양 가중치",F8.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Weight_other,wt_tot,"건강설문,검진,영양조사 가중치",F8.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Retinal,DE1_4,안저검사,F1.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Retinal,DH7_ag,당뇨망막병증 진단시기,F3.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Retinal,DH7_dg,당뇨망막병증 의사진단 여부,F8.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Retinal,DH7_pr,당뇨망막병증 현재 유병 여부,F8.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Retinal,DH7_pt,당뇨망막병증 치료,F8.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Retinal,E_DM,당뇨망막병증 유병여부,F1.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Retinal,E_DM_l,당뇨망막병증 상세_좌안,F1.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Retinal,E_DM_r,당뇨망막병증 상세_우안,F1.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Retinal,E_EM,망막전막(황반부) 유병여부,F1.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Retinal,E_EM_l,망막전막(황반부) 유병여부_좌안,F1.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Retinal,E_EM_r,망막전막(황반부) 유병여부_우안,F1.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Retinal,E_NMRC_l,무산동 안저검사_좌안,F1.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Retinal,E_NMRC_r,무산동 안저검사_우안,F1.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Retinal,E_RVO,망막정맥폐쇄 유병여부,F1.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Retinal,E_RVO_l,망막정맥폐쇄 상세_좌안,F1.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Retinal,E_RVO_r,망막정맥폐쇄 상세_우안,F1.0,[],{},False,False
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,PHQ1,BP_PHQ_1,(성인) PHQ-9 문항1,F1.0,[],{},True,True
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,PHQ2,BP_PHQ_2,(성인) PHQ-9 문항2,F1.0,[],{},True,True
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,PHQ3,BP_PHQ_3,(성인) PHQ-9 문항3,F1.0,[],{},True,True
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,PHQ4,BP_PHQ_4,(성인) PHQ-9 문항4,F1.0,[],{},True,True
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,PHQ5,BP_PHQ_5,(성인) PHQ-9 문항5,F1.0,[],{},True,True
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,PHQ6,BP_PHQ_6,(성인) PHQ-9 문항6,F1.0,[],{},True,True
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,PHQ7,BP_PHQ_7,(성인) PHQ-9 문항7,F1.0,[],{},True,True
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,PHQ8,BP_PHQ_8,(성인) PHQ-9 문항8,F1.0,[],{},True,True
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,PHQ9,BP_PHQ_9,(성인) PHQ-9 문항9,F1.0,[],{},True,True
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Hb,HE_DM_HbA1c,당뇨병(당화혈색소 포함) 유병여부(19세이상),F1.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Hb,HE_HB,헤모글로빈,F8.1,[],{},True,True
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Hb,HE_HbA1c,당화혈색소,F8.1,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Hb,HE_MCH,평균적혈구혈색소량,F8.1,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Hb,HE_MCHC,평균적혈구혈색소농도,F8.1,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,RBC,HE_RBC,적혈구,F8.2,[],{},True,True
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,MCV,HE_MCV,평균적혈구용적,F8.1,[],{},True,True
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,HbA1c,HE_DM_HbA1c,당뇨병(당화혈색소 포함) 유병여부(19세이상),F1.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,HbA1c,HE_HbA1c,당화혈색소,F8.1,[],{},True,True
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,FPG,HE_glu,공복혈당,F8.0,[],{},True,True
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Insulin,DE1_31,당뇨병혈당관리치료: 인슐린 주사,F1.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Insulin,HE_insulin,인슐린,F8.1,[],{},True,True
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Age,age,만나이,F3.0,[],{},True,True
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Sex,sex,성별,F1.0,[],{},True,True
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,BMI,HE_BMI,체질량지수,F12.1,[],{},True,True
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,BMI,HE_BMI_pct,소아청소년 체질량지수 백분위수(2-18세),F1.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Pregnancy,HE_dprg,임신개월수,F2.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Pregnancy,HE_prg,임신여부,F1.0,[],{},True,True
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Pregnancy,LW_pr,(만15세이상) 임신경험여부,F1.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Pregnancy,LW_pr_1,(만15세이상) 임신횟수,F3.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Pregnancy,N_PRG,임신 및 수유여부(가임기여성),F8.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Fasting_hours,HE_fst,공복시간,F2.0,[],{},True,True
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Creatinine,HE_Ucrea,요크레아티닌,F8.1,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Creatinine,HE_crea,혈중크레아티닌,F8.2,[],{},True,True
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Education,CH2_1,(소아) 교육수준: 학력,F1.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Education,EC_pedu_1,(성인) 유년기환경: 아버지 교육수준,F2.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Education,EC_pedu_2,(성인) 유년기환경: 어머니 교육수준,F2.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Education,edu,교육수준 재분류 코드,F1.0,[],{},True,True
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Education,educ,교육수준: 학력,F2.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Education,graduat,교육수준: 졸업여부,F1.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Income,ainc,월평균 가구총소득,F6.0,[],{},True,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Income,ho_incm,소득4분위수(가구),F1.0,[],{},True,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Income,incm,소득4분위수(개인),F1.0,[],{},True,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Smoking,BS3_1,(성인) 현재 일반담배(궐련) 흡연 여부,F1.0,[],{},True,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Smoking,sm_presnt,현재흡연율,F1.0,[],{},True,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Diabetes,DE1_3,당뇨병혈당관리치료여부,F1.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Diabetes,DE1_31,당뇨병혈당관리치료: 인슐린 주사,F1.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Diabetes,DE1_32,당뇨병혈당관리치료: 당뇨병약,F1.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Diabetes,DE1_33,당뇨병혈당관리치료: 비약물 요법,F1.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Diabetes,DE1_34,당뇨병혈당관리치료: 기타,F1.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Diabetes,DE1_35,당뇨병혈당관리치료: 기타상세,A150,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Diabetes,DE1_ag,당뇨병 진단시기,F3.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Diabetes,DE1_dg,당뇨병 의사진단 여부,F1.0,[],{},True,True
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Diabetes,DE1_pr,당뇨병 현재 유병 여부,F1.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Diabetes,DE1_pt,당뇨병 치료,F1.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Diabetes,HE_DM_HbA1c,당뇨병(당화혈색소 포함) 유병여부(19세이상),F1.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Diabetes,HE_DMdr,검진당일 당뇨병 약 복용 여부,F1.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Diabetes,HE_DMfh1,당뇨병 의사진단 여부(부),F1.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Diabetes,HE_DMfh2,당뇨병 의사진단 여부(모),F1.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Diabetes,HE_DMfh3,당뇨병 의사진단 여부(형제자매),F1.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Diabetes,LQ4_07,(성인) 활동제한 사유: 당뇨병,F1.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Depression_other,BP5,2주이상 연속 우울감 여부,F1.0,[],{},True,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Depression_other,BP6_10,1년간 자살 생각 여부,F1.0,[],{},True,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Depression_other,DF2_ag,우울증 진단시기,F3.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Depression_other,DF2_dg,우울증 의사진단 여부,F1.0,[],{},True,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Depression_other,DF2_pr,우울증 현재 유병 여부,F1.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Depression_other,DF2_pt,우울증 치료,F1.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Depression_other,LQ4_15,활동제한 사유: 우울/불안/정서상 문제,F1.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Depression_other,LQ_5HT,HINT-8 : 우울,F1.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,ID,ID,개인아이디,A30,[],{},True,True
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Stratum,kstrata,분산추정 층,F3.0,[],{},True,True
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,PSU,psu,조사구번호,A12,[],{},True,True
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Weight_interview_exam,wt_itvex,"건강설문,검진조사 가중치",F8.0,[],{},True,True
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Weight_interview_exam,wt_tot,"건강설문,검진,영양조사 가중치",F8.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Weight_exam,wt_itvex,"건강설문,검진조사 가중치",F8.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Weight_exam,wt_oe,구강검진검사 가중치,F8.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Weight_exam,wt_oent,"구강검진,영양 가중치",F8.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Weight_exam,wt_tot,"건강설문,검진,영양조사 가중치",F8.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Weight_other,wt_hs,가구조사 가중치,F8.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Weight_other,wt_itvex,"건강설문,검진조사 가중치",F8.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Weight_other,wt_ntr,영양조사 가중치,F8.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Weight_other,wt_oe,구강검진검사 가중치,F8.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Weight_other,wt_oent,"구강검진,영양 가중치",F8.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Weight_other,wt_tot,"건강설문,검진,영양조사 가중치",F8.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Retinal,DE1_4,안저검사,F1.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Retinal,DH7_ag,당뇨망막병증 진단시기,F3.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Retinal,DH7_dg,당뇨망막병증 의사진단 여부,F1.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Retinal,DH7_pr,당뇨망막병증 현재 유병 여부,F1.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Retinal,DH7_pt,당뇨망막병증 치료,F1.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Retinal,E_DM,당뇨망막병증 유병여부,F1.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Retinal,E_DM_l,당뇨망막병증 상세_좌안,F1.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Retinal,E_DM_r,당뇨망막병증 상세_우안,F1.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Retinal,E_EM,망막전막(황반부) 유병여부,F1.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Retinal,E_EM_l,망막전막(황반부) 유병여부_좌안,F1.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Retinal,E_EM_r,망막전막(황반부) 유병여부_우안,F1.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Retinal,E_NMRC_l,무산동 안저검사 여부_좌안,F1.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Retinal,E_NMRC_r,무산동 안저검사 여부_우안,F1.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Retinal,E_RVO,망막정맥폐쇄 유병여부,F1.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Retinal,E_RVO_l,망막정맥폐쇄 상세_좌안,F1.0,[],{},False,False
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Retinal,E_RVO_r,망막정맥폐쇄 상세_우안,F1.0,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Hb,HE_DM_HbA1c,당뇨병(당화혈색소 포함) 유병여부,F1.0,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Hb,HE_HB,헤모글로빈,F8.1,[],{},True,True
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Hb,HE_HbA1c,당화혈색소,F8.1,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Hb,HE_MCH,평균적혈구혈색소량,F8.1,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Hb,HE_MCHC,평균적혈구혈색소농도,F8.1,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,RBC,HE_RBC,적혈구수,F8.2,[],{},True,True
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,MCV,HE_MCV,평균적혈구용적,F8.1,[],{},True,True
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,HbA1c,HE_DM_HbA1c,당뇨병(당화혈색소 포함) 유병여부,F1.0,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,HbA1c,HE_HbA1c,당화혈색소,F8.1,[],{},True,True
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,FPG,HE_glu,공복혈당,F8.0,[],{},True,True
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Insulin,DE1_31,당뇨병 혈당관리 치료: 인슐린 주사,F1.0,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,CRP,HE_hsCRP,고감도 C반응단백,F8.1,[],{},True,True
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,CRP,HE_hsCRP_etc,고감도 C반응단백 보고범위(하한),A30,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Age,age,만나이,F3.0,[],{},True,True
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Sex,sex,성별,F1.0,[],{},True,True
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,BMI,HE_BMI,체질량지수,F8.1,[],{},True,True
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,BMI,HE_BMI_pct,소아청소년 체질량지수 백분위수(2-18세),F1.0,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Pregnancy,HE_dprg,임신개월수,F2.0,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Pregnancy,HE_prg,임신여부,F1.0,[],{},True,True
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Pregnancy,LW_pr,임신경험여부,F1.0,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Pregnancy,LW_pr_1,임신횟수,F3.0,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Fasting_hours,HE_fst,공복시간,F2.0,[],{},True,True
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Creatinine,HE_Ucrea,요중크레아티닌,F8.1,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Creatinine,HE_crea,혈중크레아티닌,F8.2,[],{},True,True
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Education,CH2_1,교육수준: 학력,F1.0,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Education,EC_pedu_1,유년기환경: 아버지 교육수준,F2.0,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Education,EC_pedu_2,유년기환경: 어머니 교육수준,F2.0,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Education,edu,교육수준 재분류 코드,F1.0,[],{},True,True
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Education,educ,교육수준: 학력,F2.0,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Education,graduat,교육수준: 졸업여부,F1.0,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Income,ainc,월평균 가구총소득,F6.0,[],{},True,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Income,ho_incm,소득4분위수(가구),F1.0,[],{},True,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Income,incm,소득4분위수(개인),F1.0,[],{},True,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Smoking,BS3_1,현재 일반담배(궐련) 흡연 여부,F1.0,[],{},True,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Smoking,sm_presnt,현재흡연율,F1.0,[],{},True,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Diabetes,DE1_3,당뇨병 혈당관리 치료 여부,F1.0,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Diabetes,DE1_31,당뇨병 혈당관리 치료: 인슐린 주사,F1.0,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Diabetes,DE1_32,당뇨병 혈당관리 치료: 당뇨병약,F1.0,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Diabetes,DE1_33,당뇨병 혈당관리 치료: 비약물 요법,F1.0,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Diabetes,DE1_34,당뇨병 혈당관리 치료: 기타,F1.0,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Diabetes,DE1_35,당뇨병 혈당관리 치료: 기타상세,A150,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Diabetes,DE1_ag,당뇨병 진단시기,F3.0,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Diabetes,DE1_dg,당뇨병 의사진단 여부,F1.0,[],{},True,True
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Diabetes,DE1_pr,당뇨병 현재 유병 여부,F1.0,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Diabetes,DE1_pt,당뇨병 치료,F1.0,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Diabetes,HE_DM_HbA1c,당뇨병(당화혈색소 포함) 유병여부,F1.0,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Diabetes,HE_DMfh1,당뇨병 의사진단 여부(부),F1.0,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Diabetes,HE_DMfh2,당뇨병 의사진단 여부(모),F1.0,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Diabetes,HE_DMfh3,당뇨병 의사진단 여부(형제자매),F1.0,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Diabetes,LQ4_07,활동제한 사유: 당뇨병,F1.0,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Depression_other,BP5,2주이상 연속 우울감 여부,F1.0,[],{},True,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Depression_other,BP6_10,1년간 자살 생각 여부,F1.0,[],{},True,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Depression_other,LQ4_15,활동제한 사유: 우울/불안/정서상 문제,F1.0,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Depression_other,LQ_5EQL,EuroQoL: 불안/우울,F1.0,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,ID,ID,개인 아이디,A30,[],{},True,True
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Stratum,kstrata,분산추정층 통합,F3.0,[],{},True,True
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,PSU,psu,조사구번호,A30,[],{},True,True
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Weight_interview_exam,wt_itvex,"건강설문,검진조사 가중치",F10.2,[],{},True,True
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Weight_interview_exam,wt_tot,"건강설문,검진,영양조사 가중치",F10.2,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Weight_exam,wt_itvex,"건강설문,검진조사 가중치",F10.2,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Weight_exam,wt_oe,구강검진검사 가중치,F10.2,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Weight_exam,wt_oent,"구강검진,영양 가중치",F10.2,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Weight_exam,wt_tot,"건강설문,검진,영양조사 가중치",F10.2,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Weight_other,wt_bia,체성분검사 가중치,F10.2,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Weight_other,wt_biant,"체성분,영양 가중치",F10.2,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Weight_other,wt_hs,가구조사 가중치,F10.2,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Weight_other,wt_itvex,"건강설문,검진조사 가중치",F10.2,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Weight_other,wt_ntr,영양조사 가중치,F10.2,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Weight_other,wt_oe,구강검진검사 가중치,F10.2,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Weight_other,wt_oent,"구강검진,영양 가중치",F10.2,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Weight_other,wt_tot,"건강설문,검진,영양조사 가중치",F10.2,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Retinal,DE1_4,안저검사,F1.0,[],{},False,False
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,PHQ1,BP_PHQ_1,PHQ-9 문항1,F1.0,[],{},True,True
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,PHQ2,BP_PHQ_2,PHQ-9 문항2,F1.0,[],{},True,True
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,PHQ3,BP_PHQ_3,PHQ-9 문항3,F1.0,[],{},True,True
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,PHQ4,BP_PHQ_4,PHQ-9 문항4,F1.0,[],{},True,True
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,PHQ5,BP_PHQ_5,PHQ-9 문항5,F1.0,[],{},True,True
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,PHQ6,BP_PHQ_6,PHQ-9 문항6,F1.0,[],{},True,True
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,PHQ7,BP_PHQ_7,PHQ-9 문항7,F1.0,[],{},True,True
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,PHQ8,BP_PHQ_8,PHQ-9 문항8,F1.0,[],{},True,True
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,PHQ9,BP_PHQ_9,PHQ-9 문항9,F1.0,[],{},True,True
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Hb,HE_HB,헤모글로빈,F8.1,[],{},True,True
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Hb,HE_HbA1c,당화혈색소,F8.1,[],{},False,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Hb,HE_MCH,평균적혈구혈색소량,F8.1,[],{},False,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Hb,HE_MCHC,평균적혈구혈색소농도,F8.1,[],{},False,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,RBC,HE_RBC,적혈구수,F8.2,[],{},True,True
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,MCV,HE_MCV,평균적혈구용적,F8.1,[],{},True,True
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,HbA1c,HE_HbA1c,당화혈색소,F8.1,[],{},True,True
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,FPG,HE_glu,공복혈당,F8.0,[],{},True,True
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Insulin,DE1_31,당뇨병 혈당관리 치료: 인슐린 주사,F1.0,[],{},False,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,CRP,HE_hsCRP,고감도 C반응단백,F8.1,[],{},True,True
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,CRP,HE_hsCRP_etc,고감도 C반응단백 보고범위(하한),A30,[],{},False,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Age,age,나이,F3.0,[],{},True,True
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Sex,sex,성별,F1.0,[],{},True,True
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,BMI,HE_BMI,체질량지수,F8.1,[],{},True,True
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,BMI,HE_BMI_pct,소아청소년 체질량지수 백분위수(2-18세),F1.0,[],{},False,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Pregnancy,HE_dprg,임신개월수,F2.0,[],{},False,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Pregnancy,HE_prg,임신여부,F1.0,[],{},True,True
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Pregnancy,LW_pr,임신경험여부,F1.0,[],{},False,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Pregnancy,LW_pr_1,임신횟수,F3.0,[],{},False,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Fasting_hours,HE_fst,공복시간,F2.0,[],{},True,True
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Creatinine,HE_Ucrea,요크레아티닌,F8.1,[],{},False,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Creatinine,HE_crea,혈중크레아티닌,F8.2,[],{},True,True
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Education,CH2_1,교육수준: 학력,F1.0,[],{},False,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Education,EC_pedu_1,유년기환경: 아버지 교육수준,F2.0,[],{},False,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Education,EC_pedu_2,유년기환경: 어머니 교육수준,F2.0,[],{},False,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Education,edu,교육수준 재분류 코드,F1.0,[],{},True,True
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Education,educ,교육수준: 학력,F2.0,[],{},False,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Education,graduat,교육수준: 졸업여부,F1.0,[],{},False,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Income,ainc,월평균 가구총소득,F6.0,[],{},True,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Income,ho_incm,소득4분위수(가구),F1.0,[],{},True,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Income,incm,소득4분위수(개인),F1.0,[],{},True,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Smoking,BS3_1,현재 일반담배(궐련) 흡연 여부,F1.0,[],{},True,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Smoking,sm_presnt,현재흡연율,F1.0,[],{},True,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Diabetes,DE1_3,당뇨병 혈당관리 치료 여부,F1.0,[],{},False,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Diabetes,DE1_31,당뇨병 혈당관리 치료: 인슐린 주사,F1.0,[],{},False,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Diabetes,DE1_32,당뇨병 혈당관리 치료: 당뇨병약,F1.0,[],{},False,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Diabetes,DE1_33,당뇨병 혈당관리 치료: 비약물 요법,F1.0,[],{},False,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Diabetes,DE1_34,당뇨병 혈당관리 치료: 기타,F1.0,[],{},False,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Diabetes,DE1_35,당뇨병 혈당관리 치료: 기타상세,A150,[],{},False,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Diabetes,DE1_ag,당뇨병 진단시기,F3.0,[],{},False,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Diabetes,DE1_dg,당뇨병 의사진단 여부,F1.0,[],{},True,True
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Diabetes,DE1_pr,당뇨병 현재 유병 여부,F1.0,[],{},False,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Diabetes,DE1_pt,당뇨병 치료,F1.0,[],{},False,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Diabetes,HE_DM_HbA1c,당뇨병 유병여부,F1.0,[],{},False,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Diabetes,HE_DMfh1,당뇨병 의사진단 여부(부),F1.0,[],{},False,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Diabetes,HE_DMfh2,당뇨병 의사진단 여부(모),F1.0,[],{},False,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Diabetes,HE_DMfh3,당뇨병 의사진단 여부(형제자매),F1.0,[],{},False,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Depression_other,BP5,2주이상 연속 우울감 여부,F1.0,[],{},True,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Depression_other,BP6_10,1년간 자살 생각 여부,F1.0,[],{},True,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Depression_other,LQ_5HT,HINT-8: 우울,F1.0,[],{},False,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,ID,ID,개인 아이디,A30,[],{},True,True
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Stratum,kstrata,분산추정 층,F3.0,[],{},True,True
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,PSU,psu,조사구번호,A12,[],{},True,True
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Weight_interview_exam,wt_itvex,"건강설문,검진조사 가중치",F8.0,[],{},True,True
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Weight_interview_exam,wt_tot,"건강설문,검진,영양조사 가중치",F8.0,[],{},False,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Weight_exam,wt_itvex,"건강설문,검진조사 가중치",F8.0,[],{},False,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Weight_exam,wt_oe,구강검진검사 가중치,F8.0,[],{},False,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Weight_exam,wt_oent,"구강검진, 영양조사 가중치",F8.0,[],{},False,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Weight_exam,wt_tot,"건강설문,검진,영양조사 가중치",F8.0,[],{},False,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Weight_other,wt_hs,가구조사 가중치,F8.0,[],{},False,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Weight_other,wt_itvex,"건강설문,검진조사 가중치",F8.0,[],{},False,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Weight_other,wt_ntr,영양조사 가중치,F8.0,[],{},False,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Weight_other,wt_oe,구강검진검사 가중치,F8.0,[],{},False,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Weight_other,wt_oent,"구강검진, 영양조사 가중치",F8.0,[],{},False,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Weight_other,wt_tot,"건강설문,검진,영양조사 가중치",F8.0,[],{},False,False
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Retinal,DE1_4,안저검사,F1.0,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Hb,HE_HB,헤모글로빈,F8.1,[],{},True,True
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Hb,HE_HbA1c,당화혈색소,F8.1,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Hb,HE_MCH,평균적혈구헤모글로빈(Mean Corpuscular Hemoglobin),F8.1,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Hb,HE_MCHC,평균적혈구혈색소농도(Mean Corpuscular Hemoglobin Concentration),F8.1,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,RBC,HE_RBC,적혈구수,F8.2,[],{},True,True
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,MCV,HE_MCV,평균적혈구용적(Mean Corpuscular Volume),F8.1,[],{},True,True
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,HbA1c,HE_HbA1c,당화혈색소,F8.1,[],{},True,True
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,FPG,HE_glu,공복혈당,F8.0,[],{},True,True
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Insulin,DE1_31,당뇨병 혈당관리 치료: 인슐린 주사,F1.0,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,CRP,HE_hsCRP,고감도 C반응단백,F8.1,[],{},True,True
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,CRP,HE_hsCRP_etc,고감도 C반응단백 보고범위(하한),A30,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Age,age,나이,F3.0,[],{},True,True
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Sex,sex,성별,F1.0,[],{},True,True
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,BMI,HE_BMI,체질량지수,F8.1,[],{},True,True
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,BMI,HE_BMI_pct,소아청소년 체질량지수 백분위수(2-18세),F1.0,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Pregnancy,HE_dprg,임신개월수,F2.0,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Pregnancy,HE_prg,임신여부,F1.0,[],{},True,True
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Pregnancy,LW_pr,임신경험여부,F1.0,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Pregnancy,LW_pr_1,임신횟수,F3.0,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Fasting_hours,HE_fst,공복시간,F2.0,[],{},True,True
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Creatinine,HE_Ucrea,요크레아티닌,F8.1,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Creatinine,HE_crea,혈중크레아티닌,F8.2,[],{},True,True
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Education,CH2_1,교육수준: 학력,F1.0,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Education,EC_pedu_1,유년기환경: 아버지 교육수준,F2.0,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Education,EC_pedu_2,유년기환경: 어머니 교육수준,F2.0,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Education,edu,교육수준 재분류 코드,F1.0,[],{},True,True
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Education,educ,교육수준: 학력,F2.0,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Education,graduat,교육수준: 졸업여부,F1.0,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Income,ainc,월평균 가구총소득,F6.0,[],{},True,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Income,ho_incm,소득4분위수(가구),F1.0,[],{},True,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Income,incm,소득4분위수(개인),F1.0,[],{},True,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Smoking,BS3_1,현재 일반담배(궐련) 흡연 여부,F1.0,[],{},True,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Smoking,sm_presnt,현재흡연율,F1.0,[],{},True,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Diabetes,DE1_3,당뇨병 혈당관리 치료 여부,F1.0,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Diabetes,DE1_31,당뇨병 혈당관리 치료: 인슐린 주사,F1.0,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Diabetes,DE1_32,당뇨병 혈당관리 치료: 당뇨병약,F1.0,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Diabetes,DE1_33,당뇨병 혈당관리 치료: 비약물 요법,F1.0,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Diabetes,DE1_34,당뇨병 혈당관리 치료: 기타,F1.0,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Diabetes,DE1_35,당뇨병 혈당관리 치료: 기타상세,A150,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Diabetes,DE1_ag,당뇨병 진단시기,F3.0,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Diabetes,DE1_dg,당뇨병 의사진단 여부,F1.0,[],{},True,True
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Diabetes,DE1_pr,당뇨병 현재 유병 여부,F1.0,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Diabetes,DE1_pt,당뇨병 치료,F1.0,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Diabetes,HE_DM_HbA1c,당뇨병 유병여부,F1.0,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Diabetes,HE_DMfh1,당뇨병 의사진단 여부(부),F1.0,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Diabetes,HE_DMfh2,당뇨병 의사진단 여부(모),F1.0,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Diabetes,HE_DMfh3,당뇨병 의사진단 여부(형제자매),F1.0,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Diabetes,LQ4_07,활동제한 사유: 당뇨병,F1.0,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Depression_other,BP5,2주이상 연속 우울감 여부,F1.0,[],{},True,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Depression_other,BP6_10,1년간 자살 생각 여부,F1.0,[],{},True,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Depression_other,LQ4_15,"활동제한 사유: 우울, 불안, 정서상 문제",F1.0,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Depression_other,LQ_5EQL,"EuroQoL: 불안, 우울",F1.0,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,ID,ID,개인 아이디,A30,[],{},True,True
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Stratum,kstrata,분산추정 층,F3.0,[],{},True,True
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,PSU,psu,조사구번호,A12,[],{},True,True
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Weight_interview_exam,wt_itvex,"건강설문,검진조사 가중치",F8.0,[],{},True,True
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Weight_interview_exam,wt_tot,"건강설문,검진,영양조사 가중치",F8.0,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Weight_exam,wt_itvex,"건강설문,검진조사 가중치",F8.0,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Weight_exam,wt_tot,"건강설문,검진,영양조사 가중치",F8.0,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Weight_other,wt_hs,가구조사 가중치,F8.0,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Weight_other,wt_itvex,"건강설문,검진조사 가중치",F8.0,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Weight_other,wt_ntr,영양조사 가중치,F8.0,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Weight_other,wt_pfnt,"폐기능,영양 가중치",F8.0,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Weight_other,wt_pft,폐기능검사 가중치,F8.0,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Weight_other,wt_tot,"건강설문,검진,영양조사 가중치",F8.0,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Retinal,DE1_4,안저검사,F1.0,[],{},False,False
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,PHQ1,BP_PHQ_1,PHQ-9 문항1,F1.0,[],{},True,True
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,PHQ2,BP_PHQ_2,PHQ-9 문항2,F1.0,[],{},True,True
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,PHQ3,BP_PHQ_3,PHQ-9 문항3,F1.0,[],{},True,True
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,PHQ4,BP_PHQ_4,PHQ-9 문항4,F1.0,[],{},True,True
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,PHQ5,BP_PHQ_5,PHQ-9 문항5,F1.0,[],{},True,True
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,PHQ6,BP_PHQ_6,PHQ-9 문항6,F1.0,[],{},True,True
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,PHQ7,BP_PHQ_7,PHQ-9 문항7,F1.0,[],{},True,True
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,PHQ8,BP_PHQ_8,PHQ-9 문항8,F1.0,[],{},True,True
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,PHQ9,BP_PHQ_9,PHQ-9 문항9,F1.0,[],{},True,True

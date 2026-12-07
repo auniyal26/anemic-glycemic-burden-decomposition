@@ -1,0 +1,7 @@
+﻿year,file,member,candidate_id,candidate_strata,candidate_psu,candidate_weight,n_missing_id,n_duplicate_id_rows,n_strata,n_nested_psus,status
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,ID,kstrata,psu,wt_itvex,0,0,27,192,design_not_verified
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,ID,kstrata,psu,wt_itvex,0,0,27,180,design_not_verified
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,ID,kstrata,psu,wt_itvex,0,0,27,192,design_not_verified
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,ID,kstrata,psu,wt_itvex,0,0,27,192,design_not_verified
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,ID,kstrata,psu,wt_itvex,0,0,27,192,design_not_verified
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,ID,kstrata,psu,wt_itvex,0,0,27,192,design_not_verified

@@ -1,0 +1,463 @@
+{
+  "script": "13_knhanes_compatibility_audit.py",
+  "created_utc": "2026-12-07T05:12:46.919697+00:00",
+  "source": "D:\\Hematological and Glycemic Decomposition of Depression\\data\\KNHANES\\raw",
+  "years_expected": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "versions": {
+    "python": "3.11.16",
+    "pyreadstat": "1.3.6",
+    "pandas": "3.0.5",
+    "numpy": "2.4.6"
+  },
+  "metadata_only": false,
+  "include_diet": false,
+  "min_cell": 10,
+  "scope": "Local schema and aggregate screening only; no harmonisation or validation claims",
+  "files": [
+    {
+      "file": "HN19_24RC(SPSS).zip",
+      "member": "HN19_24RC.sav",
+      "year": 2019,
+      "role": "DIET",
+      "status": "diet_inventory_only",
+      "rows": null,
+      "columns": null,
+      "sha256": null,
+      "duplicate_of": ""
+    },
+    {
+      "file": "HN19_24RC(SPSS).zip",
+      "member": "HN19_24RC_2day.sav",
+      "year": 2019,
+      "role": "DIET",
+      "status": "diet_inventory_only",
+      "rows": null,
+      "columns": null,
+      "sha256": null,
+      "duplicate_of": ""
+    },
+    {
+      "file": "HN19_ALL(SPSS).zip",
+      "member": "HN19_all.sav",
+      "year": 2019,
+      "role": "ALL",
+      "status": "aggregate_ok",
+      "rows": 8110,
+      "columns": 930,
+      "sha256": "905f49bfa86e67f36d258ffb0231cb448afb7576c59a8ad95e1242def3ca438d",
+      "duplicate_of": ""
+    },
+    {
+      "file": "HN19_SUP+(2).zip",
+      "member": "HN19_SUP.sav",
+      "year": 2019,
+      "role": "SUP",
+      "status": "schema_ok",
+      "rows": 7583,
+      "columns": 50,
+      "sha256": "bc87cb179b1f484b2e04676bcbd2af20844865e47931ab5bbe8316a4c029098e",
+      "duplicate_of": ""
+    },
+    {
+      "file": "HN20_ALL(SPSS).zip",
+      "member": "HN20_all.sav",
+      "year": 2020,
+      "role": "ALL",
+      "status": "aggregate_ok",
+      "rows": 7359,
+      "columns": 877,
+      "sha256": "70c8dade5dcc5ca1a97c65fa3ae8c8e3ebeb10b837e2ca0b51f23c14258e97a1",
+      "duplicate_of": ""
+    },
+    {
+      "file": "HN20_SUP+(2).zip",
+      "member": "HN20_SUP.sav",
+      "year": 2020,
+      "role": "SUP",
+      "status": "schema_ok",
+      "rows": 7222,
+      "columns": 44,
+      "sha256": "c71f6ab4237573ee5f4e8d5b53ce1cace81848f66e1a0edfd6f935662025ff75",
+      "duplicate_of": ""
+    },
+    {
+      "file": "HN21_24RC(SPSS).zip",
+      "member": "HN21_24RC.sav",
+      "year": 2021,
+      "role": "DIET",
+      "status": "diet_inventory_only",
+      "rows": null,
+      "columns": null,
+      "sha256": null,
+      "duplicate_of": ""
+    },
+    {
+      "file": "HN21_ALL(SPSS).zip",
+      "member": "HN21_all.sav",
+      "year": 2021,
+      "role": "ALL",
+      "status": "aggregate_ok",
+      "rows": 7090,
+      "columns": 882,
+      "sha256": "26c718585e52f00ff050ab64c0bfd80f0badfd4376657e43f273b9e2a22b9a8f",
+      "duplicate_of": ""
+    },
+    {
+      "file": "HN21_SUP+(2).zip",
+      "member": "HN21_SUP.sav",
+      "year": 2021,
+      "role": "SUP",
+      "status": "schema_ok",
+      "rows": 8167,
+      "columns": 44,
+      "sha256": "ad6608651e2c4b454c382f1f0de9356ea4b13c428c393dc4aee859390f668957",
+      "duplicate_of": ""
+    },
+    {
+      "file": "HN22_24RC(SPSS).zip",
+      "member": "HN22_24RC.sav",
+      "year": 2022,
+      "role": "DIET",
+      "status": "diet_inventory_only",
+      "rows": null,
+      "columns": null,
+      "sha256": null,
+      "duplicate_of": ""
+    },
+    {
+      "file": "HN22_ALL(SPSS).zip",
+      "member": "HN22_ALL.sav",
+      "year": 2022,
+      "role": "ALL",
+      "status": "aggregate_ok",
+      "rows": 6265,
+      "columns": 700,
+      "sha256": "02103297f3a6f06b98cc92634fce3f3a937d2367086bfb6280249c7025f4f798",
+      "duplicate_of": ""
+    },
+    {
+      "file": "HN23_24RC(SPSS).zip",
+      "member": "HN23_24RC.sav",
+      "year": 2023,
+      "role": "DIET",
+      "status": "diet_inventory_only",
+      "rows": null,
+      "columns": null,
+      "sha256": null,
+      "duplicate_of": ""
+    },
+    {
+      "file": "HN23_ALL(SPSS).zip",
+      "member": "HN23_ALL.sav",
+      "year": 2023,
+      "role": "ALL",
+      "status": "aggregate_ok",
+      "rows": 6929,
+      "columns": 647,
+      "sha256": "a6ab79f591315bb29eab3db6fd4f9576f74371907b5b488d60b14cf9b538ad9d",
+      "duplicate_of": ""
+    },
+    {
+      "file": "HN24_24RC(SPSS).zip",
+      "member": "HN24_24RC.sav",
+      "year": 2024,
+      "role": "DIET",
+      "status": "diet_inventory_only",
+      "rows": null,
+      "columns": null,
+      "sha256": null,
+      "duplicate_of": ""
+    },
+    {
+      "file": "HN24_ALL(SPSS).zip",
+      "member": "HN24_ALL.sav",
+      "year": 2024,
+      "role": "ALL",
+      "status": "aggregate_ok",
+      "rows": 6997,
+      "columns": 813,
+      "sha256": "72ef4df863a2700e593f3bdf734244d5ab3caabd7459c221b1be04ad58fda12b",
+      "duplicate_of": ""
+    }
+  ],
+  "candidate_maps": [
+    {
+      "file": "HN19_ALL(SPSS).zip",
+      "member": "HN19_all.sav",
+      "year": 2019,
+      "role": "ALL",
+      "resolved_name_candidates": {
+        "Hb": "HE_HB",
+        "RBC": "HE_RBC",
+        "MCV": "HE_MCV",
+        "HbA1c": "HE_HbA1c",
+        "FPG": "HE_glu",
+        "Insulin": "HE_insulin",
+        "Age": "age",
+        "Sex": "sex",
+        "BMI": "HE_BMI",
+        "Fasting_hours": "HE_fst",
+        "Creatinine": "HE_crea",
+        "Education": "edu",
+        "Diabetes": "DE1_dg",
+        "ID": "ID",
+        "Stratum": "kstrata",
+        "PSU": "psu",
+        "Weight_interview_exam": "wt_itvex"
+      },
+      "unresolved_HG7": [
+        "RDW"
+      ]
+    },
+    {
+      "file": "HN19_SUP+(2).zip",
+      "member": "HN19_SUP.sav",
+      "year": 2019,
+      "role": "SUP",
+      "resolved_name_candidates": {
+        "Age": "age",
+        "Sex": "sex",
+        "Education": "edu",
+        "ID": "ID",
+        "Stratum": "kstrata",
+        "PSU": "psu",
+        "Weight_interview_exam": "wt_itvex"
+      },
+      "unresolved_HG7": [
+        "Hb",
+        "RBC",
+        "MCV",
+        "RDW",
+        "HbA1c",
+        "FPG",
+        "Insulin"
+      ]
+    },
+    {
+      "file": "HN20_ALL(SPSS).zip",
+      "member": "HN20_all.sav",
+      "year": 2020,
+      "role": "ALL",
+      "resolved_name_candidates": {
+        "Hb": "HE_HB",
+        "RBC": "HE_RBC",
+        "MCV": "HE_MCV",
+        "HbA1c": "HE_HbA1c",
+        "FPG": "HE_glu",
+        "Insulin": "HE_insulin",
+        "Age": "age",
+        "Sex": "sex",
+        "BMI": "HE_BMI",
+        "Fasting_hours": "HE_fst",
+        "Creatinine": "HE_crea",
+        "Education": "edu",
+        "Diabetes": "DE1_dg",
+        "ID": "ID",
+        "Stratum": "kstrata",
+        "PSU": "psu",
+        "Weight_interview_exam": "wt_itvex",
+        "PHQ1": "BP_PHQ_1",
+        "PHQ2": "BP_PHQ_2",
+        "PHQ3": "BP_PHQ_3",
+        "PHQ4": "BP_PHQ_4",
+        "PHQ5": "BP_PHQ_5",
+        "PHQ6": "BP_PHQ_6",
+        "PHQ7": "BP_PHQ_7",
+        "PHQ8": "BP_PHQ_8",
+        "PHQ9": "BP_PHQ_9"
+      },
+      "unresolved_HG7": [
+        "RDW"
+      ]
+    },
+    {
+      "file": "HN20_SUP+(2).zip",
+      "member": "HN20_SUP.sav",
+      "year": 2020,
+      "role": "SUP",
+      "resolved_name_candidates": {
+        "Age": "age",
+        "Sex": "sex",
+        "Education": "edu",
+        "ID": "ID",
+        "Stratum": "kstrata",
+        "PSU": "psu",
+        "Weight_interview_exam": "wt_itvex"
+      },
+      "unresolved_HG7": [
+        "Hb",
+        "RBC",
+        "MCV",
+        "RDW",
+        "HbA1c",
+        "FPG",
+        "Insulin"
+      ]
+    },
+    {
+      "file": "HN21_ALL(SPSS).zip",
+      "member": "HN21_all.sav",
+      "year": 2021,
+      "role": "ALL",
+      "resolved_name_candidates": {
+        "Hb": "HE_HB",
+        "RBC": "HE_RBC",
+        "MCV": "HE_MCV",
+        "HbA1c": "HE_HbA1c",
+        "FPG": "HE_glu",
+        "Insulin": "HE_insulin",
+        "Age": "age",
+        "Sex": "sex",
+        "BMI": "HE_BMI",
+        "Fasting_hours": "HE_fst",
+        "Creatinine": "HE_crea",
+        "Education": "edu",
+        "Diabetes": "DE1_dg",
+        "ID": "ID",
+        "Stratum": "kstrata",
+        "PSU": "psu",
+        "Weight_interview_exam": "wt_itvex"
+      },
+      "unresolved_HG7": [
+        "RDW"
+      ]
+    },
+    {
+      "file": "HN21_SUP+(2).zip",
+      "member": "HN21_SUP.sav",
+      "year": 2021,
+      "role": "SUP",
+      "resolved_name_candidates": {
+        "Age": "age",
+        "Sex": "sex",
+        "Education": "edu",
+        "ID": "ID",
+        "Stratum": "kstrata",
+        "PSU": "psu",
+        "Weight_interview_exam": "wt_itvex"
+      },
+      "unresolved_HG7": [
+        "Hb",
+        "RBC",
+        "MCV",
+        "RDW",
+        "HbA1c",
+        "FPG",
+        "Insulin"
+      ]
+    },
+    {
+      "file": "HN22_ALL(SPSS).zip",
+      "member": "HN22_ALL.sav",
+      "year": 2022,
+      "role": "ALL",
+      "resolved_name_candidates": {
+        "Hb": "HE_HB",
+        "RBC": "HE_RBC",
+        "MCV": "HE_MCV",
+        "HbA1c": "HE_HbA1c",
+        "FPG": "HE_glu",
+        "CRP": "HE_hsCRP",
+        "Age": "age",
+        "Sex": "sex",
+        "BMI": "HE_BMI",
+        "Fasting_hours": "HE_fst",
+        "Creatinine": "HE_crea",
+        "Education": "edu",
+        "Diabetes": "DE1_dg",
+        "ID": "ID",
+        "Stratum": "kstrata",
+        "PSU": "psu",
+        "Weight_interview_exam": "wt_itvex",
+        "PHQ1": "BP_PHQ_1",
+        "PHQ2": "BP_PHQ_2",
+        "PHQ3": "BP_PHQ_3",
+        "PHQ4": "BP_PHQ_4",
+        "PHQ5": "BP_PHQ_5",
+        "PHQ6": "BP_PHQ_6",
+        "PHQ7": "BP_PHQ_7",
+        "PHQ8": "BP_PHQ_8",
+        "PHQ9": "BP_PHQ_9"
+      },
+      "unresolved_HG7": [
+        "RDW",
+        "Insulin"
+      ]
+    },
+    {
+      "file": "HN23_ALL(SPSS).zip",
+      "member": "HN23_ALL.sav",
+      "year": 2023,
+      "role": "ALL",
+      "resolved_name_candidates": {
+        "Hb": "HE_HB",
+        "RBC": "HE_RBC",
+        "MCV": "HE_MCV",
+        "HbA1c": "HE_HbA1c",
+        "FPG": "HE_glu",
+        "CRP": "HE_hsCRP",
+        "Age": "age",
+        "Sex": "sex",
+        "BMI": "HE_BMI",
+        "Fasting_hours": "HE_fst",
+        "Creatinine": "HE_crea",
+        "Education": "edu",
+        "Diabetes": "DE1_dg",
+        "ID": "ID",
+        "Stratum": "kstrata",
+        "PSU": "psu",
+        "Weight_interview_exam": "wt_itvex"
+      },
+      "unresolved_HG7": [
+        "RDW",
+        "Insulin"
+      ]
+    },
+    {
+      "file": "HN24_ALL(SPSS).zip",
+      "member": "HN24_ALL.sav",
+      "year": 2024,
+      "role": "ALL",
+      "resolved_name_candidates": {
+        "Hb": "HE_HB",
+        "RBC": "HE_RBC",
+        "MCV": "HE_MCV",
+        "HbA1c": "HE_HbA1c",
+        "FPG": "HE_glu",
+        "CRP": "HE_hsCRP",
+        "Age": "age",
+        "Sex": "sex",
+        "BMI": "HE_BMI",
+        "Fasting_hours": "HE_fst",
+        "Creatinine": "HE_crea",
+        "Education": "edu",
+        "Diabetes": "DE1_dg",
+        "ID": "ID",
+        "Stratum": "kstrata",
+        "PSU": "psu",
+        "Weight_interview_exam": "wt_itvex",
+        "PHQ1": "BP_PHQ_1",
+        "PHQ2": "BP_PHQ_2",
+        "PHQ3": "BP_PHQ_3",
+        "PHQ4": "BP_PHQ_4",
+        "PHQ5": "BP_PHQ_5",
+        "PHQ6": "BP_PHQ_6",
+        "PHQ7": "BP_PHQ_7",
+        "PHQ8": "BP_PHQ_8",
+        "PHQ9": "BP_PHQ_9"
+      },
+      "unresolved_HG7": [
+        "RDW",
+        "Insulin"
+      ]
+    }
+  ],
+  "errors": []
+}

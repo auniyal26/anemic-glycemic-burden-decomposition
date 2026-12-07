@@ -1,0 +1,134 @@
+{
+  "script": "15_cross_population_pca_cca.py",
+  "created_utc": "2026-12-07T06:42:23.902479+00:00",
+  "source_hashes": {
+    "script13_manifest": "dc38d826d5f91cfe2795386b8b9217dc8e4eb25e91556e27f4afccf1a137343c",
+    "script14_manifest": "31912303a4f9b1352eba06988a4f44a5ba9d7a0a1749a598ebf7656a391dd86c",
+    "nhanes_scaffold": "92b1266d63e8841f173683b01a42a5051db6434c03fd3ecc895b872af2a92962",
+    "script": "525fdf7ce536d7c530c9076fb3aba8aa918891c3901edf6c7af71b0c901dc001"
+  },
+  "panels": {
+    "HG6": [
+      "Hb",
+      "RBC",
+      "MCV",
+      "HbA1c",
+      "FPG",
+      "logInsulin"
+    ],
+    "HG5": [
+      "Hb",
+      "RBC",
+      "MCV",
+      "HbA1c",
+      "FPG"
+    ],
+    "HG4": [
+      "Hb",
+      "RBC",
+      "MCV",
+      "HbA1c"
+    ],
+    "G3": [
+      "HbA1c",
+      "FPG",
+      "logInsulin"
+    ]
+  },
+  "reference": "NHANES 2005–2008, separately refitted per panel and weight mode",
+  "knhanes_mappings": {
+    "2019": {
+      "Hb": "HE_HB",
+      "RBC": "HE_RBC",
+      "MCV": "HE_MCV",
+      "HbA1c": "HE_HbA1c",
+      "FPG": "HE_glu",
+      "insulin": "HE_insulin",
+      "age": "age",
+      "sex": "sex",
+      "weight": "wt_itvex",
+      "fasting": "HE_fst",
+      "pregnancy": "HE_prg"
+    },
+    "2020": {
+      "Hb": "HE_HB",
+      "RBC": "HE_RBC",
+      "MCV": "HE_MCV",
+      "HbA1c": "HE_HbA1c",
+      "FPG": "HE_glu",
+      "insulin": "HE_insulin",
+      "age": "age",
+      "sex": "sex",
+      "weight": "wt_itvex",
+      "fasting": "HE_fst",
+      "pregnancy": "HE_prg"
+    },
+    "2021": {
+      "Hb": "HE_HB",
+      "RBC": "HE_RBC",
+      "MCV": "HE_MCV",
+      "HbA1c": "HE_HbA1c",
+      "FPG": "HE_glu",
+      "insulin": "HE_insulin",
+      "age": "age",
+      "sex": "sex",
+      "weight": "wt_itvex",
+      "fasting": "HE_fst",
+      "pregnancy": "HE_prg"
+    },
+    "2022": {
+      "Hb": "HE_HB",
+      "RBC": "HE_RBC",
+      "MCV": "HE_MCV",
+      "HbA1c": "HE_HbA1c",
+      "FPG": "HE_glu",
+      "age": "age",
+      "sex": "sex",
+      "weight": "wt_itvex",
+      "fasting": "HE_fst",
+      "pregnancy": "HE_prg"
+    },
+    "2023": {
+      "Hb": "HE_HB",
+      "RBC": "HE_RBC",
+      "MCV": "HE_MCV",
+      "HbA1c": "HE_HbA1c",
+      "FPG": "HE_glu",
+      "age": "age",
+      "sex": "sex",
+      "weight": "wt_itvex",
+      "fasting": "HE_fst",
+      "pregnancy": "HE_prg"
+    },
+    "2024": {
+      "Hb": "HE_HB",
+      "RBC": "HE_RBC",
+      "MCV": "HE_MCV",
+      "HbA1c": "HE_HbA1c",
+      "FPG": "HE_glu",
+      "age": "age",
+      "sex": "sex",
+      "weight": "wt_itvex",
+      "fasting": "HE_fst",
+      "pregnancy": "HE_prg"
+    }
+  },
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "3.0.5",
+    "pyreadstat": "1.3.6"
+  },
+  "mapping_verified": false,
+  "analysis_confirmatory": false,
+  "formula_scenario_enabled": true,
+  "notes": [
+    "KNHANES candidate weight wt_itvex; not yet verified for each marker and year. Unweighted mode uses same eligible sample.",
+    "Candidate eligibility: age 20–120, sex 1/2, fasting 8–72 hours, positive candidate weights, pregnancy code 1 excluded; unknown retained. NHANES inherits archived eligibility and weight floor.",
+    "Insulin below 0.4 or missing excluded; no imputation. NHANES LOG_IN already log transformed.",
+    "Age-sex standardisation uses age 20–39,40–59,60+ crossed with sex, reference weighted cell masses, minimum 30 in both cohorts. No adjustment for health status or assays.",
+    "Reference covariance uses normalised population-moment weights. PCA uses common reference scaling; CCA uses local covariance within each block. Group similarities computed in reference score covariance metric. Fixed pair rank min(2,p,q), not estimated true rank.",
+    "NHANES internal comparison periods are not independent external cohorts. No cross-year Korea pooling, participant linkage, p values or design-adjusted uncertainty. Full-dimensional inversion is algebraic, not evidence of common biology.",
+    "Optional conversion scenario is hypothetical, not verified harmonisation. No MIDUS/MIDJA transfer or phenotypes in this script."
+  ],
+  "errors": 0
+}

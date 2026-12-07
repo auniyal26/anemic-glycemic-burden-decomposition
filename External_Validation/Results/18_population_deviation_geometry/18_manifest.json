@@ -1,0 +1,173 @@
+{
+  "script": "18_population_deviation_geometry.py",
+  "created_utc": "2026-12-07T09:28:54.919960+00:00",
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "3.0.5",
+    "pyreadstat": "1.3.6"
+  },
+  "source_hashes": {
+    "script13": "d596f49c5349aa4a5229c05323faca1fb7cc771ca3d6a134db0b6545518e9558",
+    "script15": "525fdf7ce536d7c530c9076fb3aba8aa918891c3901edf6c7af71b0c901dc001",
+    "script16": "8a9edd90b61b4fe995d8d4b581cdcee18b791063e665188b07a01679632e200b",
+    "script17": "880408d449a2f7cfbad3c0e64891fc4b6b17a3cd833edd87e545e0467f3a9fd8",
+    "manifest13": "dc38d826d5f91cfe2795386b8b9217dc8e4eb25e91556e27f4afccf1a137343c",
+    "manifest14": "31912303a4f9b1352eba06988a4f44a5ba9d7a0a1749a598ebf7656a391dd86c",
+    "manifest15": "f2a40a74f3ac32a18600205fa6c6823e8d833da2e542f4b466aa5b5150899cd2",
+    "manifest16": "61cf475c667319ebe10a4582fa81f6ee3b01bcc528bc53634e5920dd562caa43",
+    "manifest17": "e77af59b25e5f6529880f4a66c82e39baac4ee052af3fde458f7594604b9e30a",
+    "script18": "e97a2203d9da5c80b72dfa3ddf22e72316961f857f6a4e4f68d47e8528e589b8",
+    "nhanes_scaffold": "92b1266d63e8841f173683b01a42a5051db6434c03fd3ecc895b872af2a92962",
+    "script17_sample_flow": "d607908001c96e90c83795f60b2520a4dd2f252a77be3b3b2e78f5aa20a22dbd"
+  },
+  "output_hashes": {
+    "18_results.zip": "4bac9381b425b512768edbaf39d8c665d9948d6ba13aa72095f62b8b0fbe1907",
+    "18_readout.md": "abc123699420abfe0370867e726c526704d7d7f7847cfcfdd4455a31cef9f8d3"
+  },
+  "midus_midja_sources": [
+    {
+      "dataset": "MIDUS",
+      "period": "Core M2",
+      "file": "M2_BIO_AGGREGATE_N1255_20240405.sav",
+      "sha256": "d599e45cd7d6e5891c00f8779c030186a98ff027889aa7bcc2e6476433fefde8",
+      "fields": {
+        "HbA1c": "B4BHA1C",
+        "FPG": "B4BGLUC",
+        "insulin": "B4BINSLN",
+        "age": "B4ZAGE",
+        "sex": "B1PRSEX"
+      },
+      "labels": {
+        "HbA1c": "Blood Hemoglobin A1c %",
+        "FPG": "Blood Fasting Glucose levels mg/dL",
+        "insulin": "Blood Fasting Insulin levels uIU/mL",
+        "age": "Respondent age at clinic visit",
+        "sex": "Respondent's sex"
+      },
+      "RBC_conversion": null
+    },
+    {
+      "dataset": "MIDUS",
+      "period": "Refresher MR1",
+      "file": "MR1_BIO_AGGREGATE_N863_20240405.sav",
+      "sha256": "0a7d0252c0fc31f3fcdbbabf281e35f744c98af1208ad4f11149466aab29b8b5",
+      "fields": {
+        "HbA1c": "RA4BHA1C",
+        "FPG": "RA4BGLUC",
+        "insulin": "RA4BINSLN",
+        "age": "RA4ZAGE",
+        "sex": "RA1PRSEX"
+      },
+      "labels": {
+        "HbA1c": "Blood Hemoglobin A1c %",
+        "FPG": "Blood Fasting Glucose levels mg/dL",
+        "insulin": "Blood Fasting Insulin levels uIU/mL",
+        "age": "Respondent age at clinic visit",
+        "sex": "Respondent's sex"
+      },
+      "RBC_conversion": null
+    },
+    {
+      "dataset": "MIDJA",
+      "period": "Wave 1",
+      "file": "MIDJA_1_Biomarker_Public_N382_20180816.sav",
+      "sha256": "56fdbff8ec9dcdae5ea88c7e998913cac4711e435d551b536132011f196423ae",
+      "fields": {
+        "Hb": "J2CHGB",
+        "RBC": "J2CRBC",
+        "MCV": "J2CMCV",
+        "HbA1c": "J2CHBA1C",
+        "adjusted": "J2BHA1CA",
+        "age": "J2CAGE",
+        "sex": "J1SQ1"
+      },
+      "labels": {
+        "Hb": "Tokyo Lab Anemia: Hemoglobin (HGB)",
+        "RBC": "Tokyo Lab Anemia: Red Blood Cell Count",
+        "MCV": "Tokyo Lab Anemia: Mean Cell Volume (MCV)",
+        "HbA1c": "Tokyo Lab Diabetes: Hemoglobin A1c (%)",
+        "adjusted": "Tokyo Lab Diabetes: MIDUS adjusted Hemoglobin A1c (%)",
+        "age": "Age at Clinic Visit",
+        "sex": "Gender"
+      },
+      "RBC_conversion": "divide by 100, provisional"
+    },
+    {
+      "dataset": "MIDJA",
+      "period": "Wave 2",
+      "file": "MIDJA 2_Biomarker_Public_N=328_10-06-2016.sav",
+      "sha256": "f96c32c846959330bdc58b017637e275b244aff706c07f4ff2b4d01cadb386ba",
+      "fields": {
+        "Hb": "K2CHGB",
+        "RBC": "K2CRBC",
+        "MCV": "K2CMCV",
+        "HbA1c": "K2CHBA1C",
+        "adjusted": "K2BHA1CA",
+        "age": "K2CAGE",
+        "sex": "K2CSEX"
+      },
+      "labels": {
+        "Hb": "Tokyo Lab: Hemoglobin (HGB)",
+        "RBC": "Tokyo Lab: Red Blood Cell Count",
+        "MCV": "Tokyo Lab: Mean Cell Volume (MCV)",
+        "HbA1c": "Tokyo Lab: Hemoglobin A1c (%)",
+        "adjusted": "MIDUS Adjusted Tokyo Lab: Hemoglobin A1c (%)",
+        "age": "Age at Clinic Visit",
+        "sex": "Gender"
+      },
+      "RBC_conversion": "divide by 100, provisional"
+    }
+  ],
+  "panels": {
+    "HG6": [
+      "Hb",
+      "RBC",
+      "MCV",
+      "HbA1c",
+      "FPG",
+      "logInsulin"
+    ],
+    "HG5": [
+      "Hb",
+      "RBC",
+      "MCV",
+      "HbA1c",
+      "FPG"
+    ],
+    "HG4": [
+      "Hb",
+      "RBC",
+      "MCV",
+      "HbA1c"
+    ],
+    "G3": [
+      "HbA1c",
+      "FPG",
+      "logInsulin"
+    ]
+  },
+  "bootstrap": 199,
+  "seed": 18,
+  "analysis_confirmatory": false,
+  "rows": {
+    "distances": 324,
+    "group_deviation": 912,
+    "coordinates": 1428,
+    "marker_shift": 1428,
+    "reference_map": 1098,
+    "bootstrap": 194,
+    "sample_flow": 108,
+    "failures": 0
+  },
+  "notes": [
+    "Matched panel comparisons only; distances across dimensions or different reference definitions not directly comparable.",
+    "Reference mean equal population/equal period; covariance average within-period, not pooled mixture covariance.",
+    "Historical and all-population references descriptive; LOPO excludes target dataset; MIDJA Wave 2 never trains.",
+    "Whitened Gaussian W2 is mean Mahalanobis squared plus Bures covariance term in reference-whitened space; not empirical full-distribution distance.",
+    "Z group allocations partition rowwise squared norm after symmetric whitening; whitening can mix groups. Basis-dependent, not unique biological effects. Marginal group W2 and native Z shifts are separate, non-additive metrics.",
+    "Bootstrap refits reference and target moments with fixed point-fit Z axes; conditional on alignment, not survey-design inference.",
+    "Assay and fasting equivalence remain provisional; candidate weights; MIDUS/MIDJA selected samples not population-representative.",
+    "No causal identification, healthy reference or clinical thresholds. Raw data, IDs and participant scores never exported.",
+    "No arbitrary access lock. Reproduction requires lawful source access, exact dependencies and code versions."
+  ]
+}

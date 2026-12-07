@@ -1,0 +1,247 @@
+﻿year,file,member,concept,proposed_variable,status,other_candidates,source_label,source_unit_verified,target_unit,conversion_multiplier,conversion_offset,valid_codes_or_range,assay_or_instrument,eligibility_and_missing_rules,official_guide_page,review_status
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Hb,HE_HB,provisional_exact_name,HE_DM_HbA1c;HE_HbA1c;HE_MCH;HE_MCHC,헤모글로빈,,g/dL,,,,,,,UNVERIFIED
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,RBC,HE_RBC,provisional_exact_name,,적혈구,,10^6/uL,,,,,,,UNVERIFIED
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,MCV,HE_MCV,provisional_exact_name,,평균적혈구용적,,fL,,,,,,,UNVERIFIED
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,RDW,,not_detected,,,,% (RDW-CV),,,,,,,UNVERIFIED
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,HbA1c,HE_HbA1c,provisional_exact_name,HE_DM_HbA1c,당화혈색소,,% (NGSP),,,,,,,UNVERIFIED
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,FPG,HE_glu,provisional_exact_name,,공복혈당,,mg/dL,,,,,,,UNVERIFIED
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Insulin,HE_insulin,provisional_exact_name,DE1_31;HE_insulin_etc,인슐린,,uIU/mL before natural log,,,,,,,UNVERIFIED
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Ferritin,,not_detected,,,,ug/L,,,,,,,UNVERIFIED
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,sTfR,,not_detected,,,,mg/L (assay comparability required),,,,,,,UNVERIFIED
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,CRP,,not_detected,,,,mg/L,,,,,,,UNVERIFIED
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,OGTT,,not_detected,,,,mg/dL (2 h),,,,,,,UNVERIFIED
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Age,age,provisional_exact_name,,만나이,,years,,,,,,,UNVERIFIED
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Sex,sex,provisional_exact_name,,성별,,,,,,,,,UNVERIFIED
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,BMI,HE_BMI,provisional_exact_name,HE_BMI_pct,체질량지수,,kg/m^2,,,,,,,UNVERIFIED
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Pregnancy,HE_prg,provisional_exact_name,HE_dprg;LW_pr;LW_pr_1;N_PRG,임신여부,,,,,,,,,UNVERIFIED
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Fasting_hours,HE_fst,provisional_exact_name,,공복시간,,hours,,,,,,,UNVERIFIED
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Creatinine,HE_crea,provisional_exact_name,HE_Ucrea,혈중크레아티닌,,mg/dL,,,,,,,UNVERIFIED
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,eGFR,,not_detected,,,,mL/min/1.73 m^2,,,,,,,UNVERIFIED
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Education,edu,provisional_exact_name,CH2_1;EC_pedu_1;EC_pedu_2;educ;graduat,교육수준 재분류 코드,,,,,,,,,UNVERIFIED
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Income,,ambiguous_exact_names,ainc;ho_incm;incm,,,,,,,,,,UNVERIFIED
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Smoking,,ambiguous_exact_names,BS3_1;BS3_2;sm_presnt,,,,,,,,,,UNVERIFIED
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Diabetes,DE1_dg,provisional_exact_name,DE1_3;DE1_31;DE1_32;DE1_33;DE1_34;DE1_35;DE1_ag;DE1_pr;DE1_pt;HE_DM_HbA1c;HE_DMdr;HE_DMfh1;HE_DMfh2;HE_DMfh3;LQ4_07,당뇨병 의사진단여부,,,,,,,,,UNVERIFIED
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Cognition,,not_detected,,,,,,,,,,,UNVERIFIED
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,PHQ_total,,not_detected,,,,,,,,,,,UNVERIFIED
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Depression_other,,ambiguous_exact_names,BP5;BP6_10;DF2_ag;DF2_dg;DF2_pr;DF2_pt;LQ4_15;LQ_5EQL;LQ_5HT,,,,,,,,,,UNVERIFIED
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,ID,ID,provisional_exact_name,,개인아이디,,,,,,,,,UNVERIFIED
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Stratum,kstrata,provisional_exact_name,,분산추정 층,,,,,,,,,UNVERIFIED
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,PSU,psu,provisional_exact_name,,조사구번호,,,,,,,,,UNVERIFIED
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Weight_interview_exam,wt_itvex,provisional_exact_name,wt_tot,"건강설문,검진조사 가중치",,,,,,,,,UNVERIFIED
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Weight_exam,,label_review_required,wt_itvex;wt_oe;wt_oent;wt_tot,,,,,,,,,,UNVERIFIED
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Weight_other,,label_review_required,wt_ex1;wt_ex1nt;wt_hs;wt_ige;wt_igent;wt_itvex;wt_ntr;wt_oe;wt_oent;wt_pfnt;wt_pft;wt_tot,,,,,,,,,,UNVERIFIED
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,Retinal,,label_review_required,DE1_4;DH7_ag;DH7_dg;DH7_pr;DH7_pt;E_DM;E_DM_l;E_DM_r;E_EM;E_EM_l;E_EM_r;E_NMRC_l;E_NMRC_r;E_RVO;E_RVO_l;E_RVO_r,,,,,,,,,,UNVERIFIED
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,PHQ1,,not_detected,,,,,,,,,,,UNVERIFIED
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,PHQ2,,not_detected,,,,,,,,,,,UNVERIFIED
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,PHQ3,,not_detected,,,,,,,,,,,UNVERIFIED
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,PHQ4,,not_detected,,,,,,,,,,,UNVERIFIED
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,PHQ5,,not_detected,,,,,,,,,,,UNVERIFIED
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,PHQ6,,not_detected,,,,,,,,,,,UNVERIFIED
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,PHQ7,,not_detected,,,,,,,,,,,UNVERIFIED
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,PHQ8,,not_detected,,,,,,,,,,,UNVERIFIED
+2019,HN19_ALL(SPSS).zip,HN19_all.sav,PHQ9,,not_detected,,,,,,,,,,,UNVERIFIED
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Hb,HE_HB,provisional_exact_name,HE_DM_HbA1c;HE_HbA1c;HE_MCH;HE_MCHC,헤모글로빈,,g/dL,,,,,,,UNVERIFIED
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,RBC,HE_RBC,provisional_exact_name,,적혈구,,10^6/uL,,,,,,,UNVERIFIED
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,MCV,HE_MCV,provisional_exact_name,,평균적혈구용적,,fL,,,,,,,UNVERIFIED
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,RDW,,not_detected,,,,% (RDW-CV),,,,,,,UNVERIFIED
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,HbA1c,HE_HbA1c,provisional_exact_name,HE_DM_HbA1c,당화혈색소,,% (NGSP),,,,,,,UNVERIFIED
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,FPG,HE_glu,provisional_exact_name,,공복혈당,,mg/dL,,,,,,,UNVERIFIED
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Insulin,HE_insulin,provisional_exact_name,DE1_31;HE_insulin_etc,인슐린,,uIU/mL before natural log,,,,,,,UNVERIFIED
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Ferritin,,not_detected,,,,ug/L,,,,,,,UNVERIFIED
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,sTfR,,not_detected,,,,mg/L (assay comparability required),,,,,,,UNVERIFIED
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,CRP,,not_detected,,,,mg/L,,,,,,,UNVERIFIED
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,OGTT,,not_detected,,,,mg/dL (2 h),,,,,,,UNVERIFIED
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Age,age,provisional_exact_name,,만나이,,years,,,,,,,UNVERIFIED
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Sex,sex,provisional_exact_name,,성별,,,,,,,,,UNVERIFIED
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,BMI,HE_BMI,provisional_exact_name,HE_BMI_pct,체질량지수,,kg/m^2,,,,,,,UNVERIFIED
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Pregnancy,HE_prg,provisional_exact_name,HE_dprg;LW_pr;LW_pr_1;N_PRG,임신여부,,,,,,,,,UNVERIFIED
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Fasting_hours,HE_fst,provisional_exact_name,,공복시간,,hours,,,,,,,UNVERIFIED
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Creatinine,HE_crea,provisional_exact_name,HE_Ucrea;HE_Ucrea_etc,혈중크레아티닌,,mg/dL,,,,,,,UNVERIFIED
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,eGFR,,not_detected,,,,mL/min/1.73 m^2,,,,,,,UNVERIFIED
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Education,edu,provisional_exact_name,CH2_1;EC_pedu_1;EC_pedu_2;educ;graduat,교육수준 재분류 코드,,,,,,,,,UNVERIFIED
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Income,,ambiguous_exact_names,ainc;ho_incm;incm,,,,,,,,,,UNVERIFIED
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Smoking,,ambiguous_exact_names,BS3_1;sm_presnt,,,,,,,,,,UNVERIFIED
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Diabetes,DE1_dg,provisional_exact_name,DE1_3;DE1_31;DE1_32;DE1_33;DE1_34;DE1_35;DE1_ag;DE1_pr;DE1_pt;HE_DM_HbA1c;HE_DMdr;HE_DMfh1;HE_DMfh2;HE_DMfh3;LQ4_07,당뇨병 의사진단 여부,,,,,,,,,UNVERIFIED
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Cognition,,not_detected,,,,,,,,,,,UNVERIFIED
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,PHQ_total,,not_detected,,,,,,,,,,,UNVERIFIED
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Depression_other,,ambiguous_exact_names,BP5;BP6_10;DF2_ag;DF2_dg;DF2_pr;DF2_pt;LQ4_15;LQ_5EQL,,,,,,,,,,UNVERIFIED
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,ID,ID,provisional_exact_name,,개인아이디,,,,,,,,,UNVERIFIED
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Stratum,kstrata,provisional_exact_name,,분산추정 층,,,,,,,,,UNVERIFIED
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,PSU,psu,provisional_exact_name,,조사구번호,,,,,,,,,UNVERIFIED
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Weight_interview_exam,wt_itvex,provisional_exact_name,wt_tot,"건강설문,검진조사 가중치",,,,,,,,,UNVERIFIED
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Weight_exam,,label_review_required,wt_itvex;wt_oe;wt_oent;wt_tot,,,,,,,,,,UNVERIFIED
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Weight_other,,label_review_required,wt_hs;wt_itvex;wt_ntr;wt_oe;wt_oent;wt_tot,,,,,,,,,,UNVERIFIED
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,Retinal,,label_review_required,DE1_4;DH7_ag;DH7_dg;DH7_pr;DH7_pt;E_DM;E_DM_l;E_DM_r;E_EM;E_EM_l;E_EM_r;E_NMRC_l;E_NMRC_r;E_RVO;E_RVO_l;E_RVO_r,,,,,,,,,,UNVERIFIED
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,PHQ1,BP_PHQ_1,provisional_exact_name,,(성인) PHQ-9 문항1,,,,,,,,,UNVERIFIED
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,PHQ2,BP_PHQ_2,provisional_exact_name,,(성인) PHQ-9 문항2,,,,,,,,,UNVERIFIED
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,PHQ3,BP_PHQ_3,provisional_exact_name,,(성인) PHQ-9 문항3,,,,,,,,,UNVERIFIED
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,PHQ4,BP_PHQ_4,provisional_exact_name,,(성인) PHQ-9 문항4,,,,,,,,,UNVERIFIED
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,PHQ5,BP_PHQ_5,provisional_exact_name,,(성인) PHQ-9 문항5,,,,,,,,,UNVERIFIED
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,PHQ6,BP_PHQ_6,provisional_exact_name,,(성인) PHQ-9 문항6,,,,,,,,,UNVERIFIED
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,PHQ7,BP_PHQ_7,provisional_exact_name,,(성인) PHQ-9 문항7,,,,,,,,,UNVERIFIED
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,PHQ8,BP_PHQ_8,provisional_exact_name,,(성인) PHQ-9 문항8,,,,,,,,,UNVERIFIED
+2020,HN20_ALL(SPSS).zip,HN20_all.sav,PHQ9,BP_PHQ_9,provisional_exact_name,,(성인) PHQ-9 문항9,,,,,,,,,UNVERIFIED
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Hb,HE_HB,provisional_exact_name,HE_DM_HbA1c;HE_HbA1c;HE_MCH;HE_MCHC,헤모글로빈,,g/dL,,,,,,,UNVERIFIED
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,RBC,HE_RBC,provisional_exact_name,,적혈구,,10^6/uL,,,,,,,UNVERIFIED
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,MCV,HE_MCV,provisional_exact_name,,평균적혈구용적,,fL,,,,,,,UNVERIFIED
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,RDW,,not_detected,,,,% (RDW-CV),,,,,,,UNVERIFIED
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,HbA1c,HE_HbA1c,provisional_exact_name,HE_DM_HbA1c,당화혈색소,,% (NGSP),,,,,,,UNVERIFIED
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,FPG,HE_glu,provisional_exact_name,,공복혈당,,mg/dL,,,,,,,UNVERIFIED
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Insulin,HE_insulin,provisional_exact_name,DE1_31,인슐린,,uIU/mL before natural log,,,,,,,UNVERIFIED
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Ferritin,,not_detected,,,,ug/L,,,,,,,UNVERIFIED
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,sTfR,,not_detected,,,,mg/L (assay comparability required),,,,,,,UNVERIFIED
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,CRP,,not_detected,,,,mg/L,,,,,,,UNVERIFIED
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,OGTT,,not_detected,,,,mg/dL (2 h),,,,,,,UNVERIFIED
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Age,age,provisional_exact_name,,만나이,,years,,,,,,,UNVERIFIED
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Sex,sex,provisional_exact_name,,성별,,,,,,,,,UNVERIFIED
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,BMI,HE_BMI,provisional_exact_name,HE_BMI_pct,체질량지수,,kg/m^2,,,,,,,UNVERIFIED
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Pregnancy,HE_prg,provisional_exact_name,HE_dprg;LW_pr;LW_pr_1;N_PRG,임신여부,,,,,,,,,UNVERIFIED
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Fasting_hours,HE_fst,provisional_exact_name,,공복시간,,hours,,,,,,,UNVERIFIED
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Creatinine,HE_crea,provisional_exact_name,HE_Ucrea,혈중크레아티닌,,mg/dL,,,,,,,UNVERIFIED
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,eGFR,,not_detected,,,,mL/min/1.73 m^2,,,,,,,UNVERIFIED
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Education,edu,provisional_exact_name,CH2_1;EC_pedu_1;EC_pedu_2;educ;graduat,교육수준 재분류 코드,,,,,,,,,UNVERIFIED
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Income,,ambiguous_exact_names,ainc;ho_incm;incm,,,,,,,,,,UNVERIFIED
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Smoking,,ambiguous_exact_names,BS3_1;sm_presnt,,,,,,,,,,UNVERIFIED
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Diabetes,DE1_dg,provisional_exact_name,DE1_3;DE1_31;DE1_32;DE1_33;DE1_34;DE1_35;DE1_ag;DE1_pr;DE1_pt;HE_DM_HbA1c;HE_DMdr;HE_DMfh1;HE_DMfh2;HE_DMfh3;LQ4_07,당뇨병 의사진단 여부,,,,,,,,,UNVERIFIED
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Cognition,,not_detected,,,,,,,,,,,UNVERIFIED
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,PHQ_total,,not_detected,,,,,,,,,,,UNVERIFIED
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Depression_other,,ambiguous_exact_names,BP5;BP6_10;DF2_ag;DF2_dg;DF2_pr;DF2_pt;LQ4_15;LQ_5HT,,,,,,,,,,UNVERIFIED
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,ID,ID,provisional_exact_name,,개인아이디,,,,,,,,,UNVERIFIED
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Stratum,kstrata,provisional_exact_name,,분산추정 층,,,,,,,,,UNVERIFIED
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,PSU,psu,provisional_exact_name,,조사구번호,,,,,,,,,UNVERIFIED
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Weight_interview_exam,wt_itvex,provisional_exact_name,wt_tot,"건강설문,검진조사 가중치",,,,,,,,,UNVERIFIED
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Weight_exam,,label_review_required,wt_itvex;wt_oe;wt_oent;wt_tot,,,,,,,,,,UNVERIFIED
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Weight_other,,label_review_required,wt_hs;wt_itvex;wt_ntr;wt_oe;wt_oent;wt_tot,,,,,,,,,,UNVERIFIED
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,Retinal,,label_review_required,DE1_4;DH7_ag;DH7_dg;DH7_pr;DH7_pt;E_DM;E_DM_l;E_DM_r;E_EM;E_EM_l;E_EM_r;E_NMRC_l;E_NMRC_r;E_RVO;E_RVO_l;E_RVO_r,,,,,,,,,,UNVERIFIED
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,PHQ1,,not_detected,,,,,,,,,,,UNVERIFIED
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,PHQ2,,not_detected,,,,,,,,,,,UNVERIFIED
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,PHQ3,,not_detected,,,,,,,,,,,UNVERIFIED
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,PHQ4,,not_detected,,,,,,,,,,,UNVERIFIED
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,PHQ5,,not_detected,,,,,,,,,,,UNVERIFIED
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,PHQ6,,not_detected,,,,,,,,,,,UNVERIFIED
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,PHQ7,,not_detected,,,,,,,,,,,UNVERIFIED
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,PHQ8,,not_detected,,,,,,,,,,,UNVERIFIED
+2021,HN21_ALL(SPSS).zip,HN21_all.sav,PHQ9,,not_detected,,,,,,,,,,,UNVERIFIED
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Hb,HE_HB,provisional_exact_name,HE_DM_HbA1c;HE_HbA1c;HE_MCH;HE_MCHC,헤모글로빈,,g/dL,,,,,,,UNVERIFIED
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,RBC,HE_RBC,provisional_exact_name,,적혈구수,,10^6/uL,,,,,,,UNVERIFIED
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,MCV,HE_MCV,provisional_exact_name,,평균적혈구용적,,fL,,,,,,,UNVERIFIED
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,RDW,,not_detected,,,,% (RDW-CV),,,,,,,UNVERIFIED
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,HbA1c,HE_HbA1c,provisional_exact_name,HE_DM_HbA1c,당화혈색소,,% (NGSP),,,,,,,UNVERIFIED
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,FPG,HE_glu,provisional_exact_name,,공복혈당,,mg/dL,,,,,,,UNVERIFIED
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Insulin,,label_review_required,DE1_31,,,uIU/mL before natural log,,,,,,,UNVERIFIED
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Ferritin,,not_detected,,,,ug/L,,,,,,,UNVERIFIED
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,sTfR,,not_detected,,,,mg/L (assay comparability required),,,,,,,UNVERIFIED
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,CRP,HE_hsCRP,provisional_exact_name,HE_hsCRP_etc,고감도 C반응단백,,mg/L,,,,,,,UNVERIFIED
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,OGTT,,not_detected,,,,mg/dL (2 h),,,,,,,UNVERIFIED
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Age,age,provisional_exact_name,,만나이,,years,,,,,,,UNVERIFIED
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Sex,sex,provisional_exact_name,,성별,,,,,,,,,UNVERIFIED
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,BMI,HE_BMI,provisional_exact_name,HE_BMI_pct,체질량지수,,kg/m^2,,,,,,,UNVERIFIED
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Pregnancy,HE_prg,provisional_exact_name,HE_dprg;LW_pr;LW_pr_1,임신여부,,,,,,,,,UNVERIFIED
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Fasting_hours,HE_fst,provisional_exact_name,,공복시간,,hours,,,,,,,UNVERIFIED
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Creatinine,HE_crea,provisional_exact_name,HE_Ucrea,혈중크레아티닌,,mg/dL,,,,,,,UNVERIFIED
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,eGFR,,not_detected,,,,mL/min/1.73 m^2,,,,,,,UNVERIFIED
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Education,edu,provisional_exact_name,CH2_1;EC_pedu_1;EC_pedu_2;educ;graduat,교육수준 재분류 코드,,,,,,,,,UNVERIFIED
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Income,,ambiguous_exact_names,ainc;ho_incm;incm,,,,,,,,,,UNVERIFIED
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Smoking,,ambiguous_exact_names,BS3_1;sm_presnt,,,,,,,,,,UNVERIFIED
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Diabetes,DE1_dg,provisional_exact_name,DE1_3;DE1_31;DE1_32;DE1_33;DE1_34;DE1_35;DE1_ag;DE1_pr;DE1_pt;HE_DM_HbA1c;HE_DMfh1;HE_DMfh2;HE_DMfh3;LQ4_07,당뇨병 의사진단 여부,,,,,,,,,UNVERIFIED
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Cognition,,not_detected,,,,,,,,,,,UNVERIFIED
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,PHQ_total,,not_detected,,,,,,,,,,,UNVERIFIED
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Depression_other,,ambiguous_exact_names,BP5;BP6_10;LQ4_15;LQ_5EQL,,,,,,,,,,UNVERIFIED
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,ID,ID,provisional_exact_name,,개인 아이디,,,,,,,,,UNVERIFIED
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Stratum,kstrata,provisional_exact_name,,분산추정층 통합,,,,,,,,,UNVERIFIED
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,PSU,psu,provisional_exact_name,,조사구번호,,,,,,,,,UNVERIFIED
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Weight_interview_exam,wt_itvex,provisional_exact_name,wt_tot,"건강설문,검진조사 가중치",,,,,,,,,UNVERIFIED
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Weight_exam,,label_review_required,wt_itvex;wt_oe;wt_oent;wt_tot,,,,,,,,,,UNVERIFIED
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Weight_other,,label_review_required,wt_bia;wt_biant;wt_hs;wt_itvex;wt_ntr;wt_oe;wt_oent;wt_tot,,,,,,,,,,UNVERIFIED
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,Retinal,,label_review_required,DE1_4,,,,,,,,,,UNVERIFIED
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,PHQ1,BP_PHQ_1,provisional_exact_name,,PHQ-9 문항1,,,,,,,,,UNVERIFIED
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,PHQ2,BP_PHQ_2,provisional_exact_name,,PHQ-9 문항2,,,,,,,,,UNVERIFIED
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,PHQ3,BP_PHQ_3,provisional_exact_name,,PHQ-9 문항3,,,,,,,,,UNVERIFIED
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,PHQ4,BP_PHQ_4,provisional_exact_name,,PHQ-9 문항4,,,,,,,,,UNVERIFIED
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,PHQ5,BP_PHQ_5,provisional_exact_name,,PHQ-9 문항5,,,,,,,,,UNVERIFIED
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,PHQ6,BP_PHQ_6,provisional_exact_name,,PHQ-9 문항6,,,,,,,,,UNVERIFIED
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,PHQ7,BP_PHQ_7,provisional_exact_name,,PHQ-9 문항7,,,,,,,,,UNVERIFIED
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,PHQ8,BP_PHQ_8,provisional_exact_name,,PHQ-9 문항8,,,,,,,,,UNVERIFIED
+2022,HN22_ALL(SPSS).zip,HN22_ALL.sav,PHQ9,BP_PHQ_9,provisional_exact_name,,PHQ-9 문항9,,,,,,,,,UNVERIFIED
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Hb,HE_HB,provisional_exact_name,HE_HbA1c;HE_MCH;HE_MCHC,헤모글로빈,,g/dL,,,,,,,UNVERIFIED
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,RBC,HE_RBC,provisional_exact_name,,적혈구수,,10^6/uL,,,,,,,UNVERIFIED
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,MCV,HE_MCV,provisional_exact_name,,평균적혈구용적,,fL,,,,,,,UNVERIFIED
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,RDW,,not_detected,,,,% (RDW-CV),,,,,,,UNVERIFIED
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,HbA1c,HE_HbA1c,provisional_exact_name,,당화혈색소,,% (NGSP),,,,,,,UNVERIFIED
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,FPG,HE_glu,provisional_exact_name,,공복혈당,,mg/dL,,,,,,,UNVERIFIED
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Insulin,,label_review_required,DE1_31,,,uIU/mL before natural log,,,,,,,UNVERIFIED
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Ferritin,,not_detected,,,,ug/L,,,,,,,UNVERIFIED
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,sTfR,,not_detected,,,,mg/L (assay comparability required),,,,,,,UNVERIFIED
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,CRP,HE_hsCRP,provisional_exact_name,HE_hsCRP_etc,고감도 C반응단백,,mg/L,,,,,,,UNVERIFIED
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,OGTT,,not_detected,,,,mg/dL (2 h),,,,,,,UNVERIFIED
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Age,age,provisional_exact_name,,나이,,years,,,,,,,UNVERIFIED
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Sex,sex,provisional_exact_name,,성별,,,,,,,,,UNVERIFIED
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,BMI,HE_BMI,provisional_exact_name,HE_BMI_pct,체질량지수,,kg/m^2,,,,,,,UNVERIFIED
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Pregnancy,HE_prg,provisional_exact_name,HE_dprg;LW_pr;LW_pr_1,임신여부,,,,,,,,,UNVERIFIED
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Fasting_hours,HE_fst,provisional_exact_name,,공복시간,,hours,,,,,,,UNVERIFIED
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Creatinine,HE_crea,provisional_exact_name,HE_Ucrea,혈중크레아티닌,,mg/dL,,,,,,,UNVERIFIED
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,eGFR,,not_detected,,,,mL/min/1.73 m^2,,,,,,,UNVERIFIED
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Education,edu,provisional_exact_name,CH2_1;EC_pedu_1;EC_pedu_2;educ;graduat,교육수준 재분류 코드,,,,,,,,,UNVERIFIED
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Income,,ambiguous_exact_names,ainc;ho_incm;incm,,,,,,,,,,UNVERIFIED
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Smoking,,ambiguous_exact_names,BS3_1;sm_presnt,,,,,,,,,,UNVERIFIED
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Diabetes,DE1_dg,provisional_exact_name,DE1_3;DE1_31;DE1_32;DE1_33;DE1_34;DE1_35;DE1_ag;DE1_pr;DE1_pt;HE_DM_HbA1c;HE_DMfh1;HE_DMfh2;HE_DMfh3,당뇨병 의사진단 여부,,,,,,,,,UNVERIFIED
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Cognition,,not_detected,,,,,,,,,,,UNVERIFIED
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,PHQ_total,,not_detected,,,,,,,,,,,UNVERIFIED
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Depression_other,,ambiguous_exact_names,BP5;BP6_10;LQ_5HT,,,,,,,,,,UNVERIFIED
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,ID,ID,provisional_exact_name,,개인 아이디,,,,,,,,,UNVERIFIED
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Stratum,kstrata,provisional_exact_name,,분산추정 층,,,,,,,,,UNVERIFIED
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,PSU,psu,provisional_exact_name,,조사구번호,,,,,,,,,UNVERIFIED
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Weight_interview_exam,wt_itvex,provisional_exact_name,wt_tot,"건강설문,검진조사 가중치",,,,,,,,,UNVERIFIED
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Weight_exam,,label_review_required,wt_itvex;wt_oe;wt_oent;wt_tot,,,,,,,,,,UNVERIFIED
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Weight_other,,label_review_required,wt_hs;wt_itvex;wt_ntr;wt_oe;wt_oent;wt_tot,,,,,,,,,,UNVERIFIED
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,Retinal,,label_review_required,DE1_4,,,,,,,,,,UNVERIFIED
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,PHQ1,,not_detected,,,,,,,,,,,UNVERIFIED
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,PHQ2,,not_detected,,,,,,,,,,,UNVERIFIED
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,PHQ3,,not_detected,,,,,,,,,,,UNVERIFIED
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,PHQ4,,not_detected,,,,,,,,,,,UNVERIFIED
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,PHQ5,,not_detected,,,,,,,,,,,UNVERIFIED
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,PHQ6,,not_detected,,,,,,,,,,,UNVERIFIED
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,PHQ7,,not_detected,,,,,,,,,,,UNVERIFIED
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,PHQ8,,not_detected,,,,,,,,,,,UNVERIFIED
+2023,HN23_ALL(SPSS).zip,HN23_ALL.sav,PHQ9,,not_detected,,,,,,,,,,,UNVERIFIED
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Hb,HE_HB,provisional_exact_name,HE_HbA1c;HE_MCH;HE_MCHC,헤모글로빈,,g/dL,,,,,,,UNVERIFIED
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,RBC,HE_RBC,provisional_exact_name,,적혈구수,,10^6/uL,,,,,,,UNVERIFIED
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,MCV,HE_MCV,provisional_exact_name,,평균적혈구용적(Mean Corpuscular Volume),,fL,,,,,,,UNVERIFIED
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,RDW,,not_detected,,,,% (RDW-CV),,,,,,,UNVERIFIED
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,HbA1c,HE_HbA1c,provisional_exact_name,,당화혈색소,,% (NGSP),,,,,,,UNVERIFIED
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,FPG,HE_glu,provisional_exact_name,,공복혈당,,mg/dL,,,,,,,UNVERIFIED
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Insulin,,label_review_required,DE1_31,,,uIU/mL before natural log,,,,,,,UNVERIFIED
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Ferritin,,not_detected,,,,ug/L,,,,,,,UNVERIFIED
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,sTfR,,not_detected,,,,mg/L (assay comparability required),,,,,,,UNVERIFIED
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,CRP,HE_hsCRP,provisional_exact_name,HE_hsCRP_etc,고감도 C반응단백,,mg/L,,,,,,,UNVERIFIED
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,OGTT,,not_detected,,,,mg/dL (2 h),,,,,,,UNVERIFIED
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Age,age,provisional_exact_name,,나이,,years,,,,,,,UNVERIFIED
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Sex,sex,provisional_exact_name,,성별,,,,,,,,,UNVERIFIED
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,BMI,HE_BMI,provisional_exact_name,HE_BMI_pct,체질량지수,,kg/m^2,,,,,,,UNVERIFIED
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Pregnancy,HE_prg,provisional_exact_name,HE_dprg;LW_pr;LW_pr_1,임신여부,,,,,,,,,UNVERIFIED
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Fasting_hours,HE_fst,provisional_exact_name,,공복시간,,hours,,,,,,,UNVERIFIED
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Creatinine,HE_crea,provisional_exact_name,HE_Ucrea,혈중크레아티닌,,mg/dL,,,,,,,UNVERIFIED
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,eGFR,,not_detected,,,,mL/min/1.73 m^2,,,,,,,UNVERIFIED
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Education,edu,provisional_exact_name,CH2_1;EC_pedu_1;EC_pedu_2;educ;graduat,교육수준 재분류 코드,,,,,,,,,UNVERIFIED
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Income,,ambiguous_exact_names,ainc;ho_incm;incm,,,,,,,,,,UNVERIFIED
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Smoking,,ambiguous_exact_names,BS3_1;sm_presnt,,,,,,,,,,UNVERIFIED
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Diabetes,DE1_dg,provisional_exact_name,DE1_3;DE1_31;DE1_32;DE1_33;DE1_34;DE1_35;DE1_ag;DE1_pr;DE1_pt;HE_DM_HbA1c;HE_DMfh1;HE_DMfh2;HE_DMfh3;LQ4_07,당뇨병 의사진단 여부,,,,,,,,,UNVERIFIED
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Cognition,,not_detected,,,,,,,,,,,UNVERIFIED
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,PHQ_total,,not_detected,,,,,,,,,,,UNVERIFIED
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Depression_other,,ambiguous_exact_names,BP5;BP6_10;LQ4_15;LQ_5EQL,,,,,,,,,,UNVERIFIED
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,ID,ID,provisional_exact_name,,개인 아이디,,,,,,,,,UNVERIFIED
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Stratum,kstrata,provisional_exact_name,,분산추정 층,,,,,,,,,UNVERIFIED
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,PSU,psu,provisional_exact_name,,조사구번호,,,,,,,,,UNVERIFIED
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Weight_interview_exam,wt_itvex,provisional_exact_name,wt_tot,"건강설문,검진조사 가중치",,,,,,,,,UNVERIFIED
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Weight_exam,,label_review_required,wt_itvex;wt_tot,,,,,,,,,,UNVERIFIED
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Weight_other,,label_review_required,wt_hs;wt_itvex;wt_ntr;wt_pfnt;wt_pft;wt_tot,,,,,,,,,,UNVERIFIED
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,Retinal,,label_review_required,DE1_4,,,,,,,,,,UNVERIFIED
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,PHQ1,BP_PHQ_1,provisional_exact_name,,PHQ-9 문항1,,,,,,,,,UNVERIFIED
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,PHQ2,BP_PHQ_2,provisional_exact_name,,PHQ-9 문항2,,,,,,,,,UNVERIFIED
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,PHQ3,BP_PHQ_3,provisional_exact_name,,PHQ-9 문항3,,,,,,,,,UNVERIFIED
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,PHQ4,BP_PHQ_4,provisional_exact_name,,PHQ-9 문항4,,,,,,,,,UNVERIFIED
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,PHQ5,BP_PHQ_5,provisional_exact_name,,PHQ-9 문항5,,,,,,,,,UNVERIFIED
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,PHQ6,BP_PHQ_6,provisional_exact_name,,PHQ-9 문항6,,,,,,,,,UNVERIFIED
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,PHQ7,BP_PHQ_7,provisional_exact_name,,PHQ-9 문항7,,,,,,,,,UNVERIFIED
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,PHQ8,BP_PHQ_8,provisional_exact_name,,PHQ-9 문항8,,,,,,,,,UNVERIFIED
+2024,HN24_ALL(SPSS).zip,HN24_ALL.sav,PHQ9,BP_PHQ_9,provisional_exact_name,,PHQ-9 문항9,,,,,,,,,UNVERIFIED
