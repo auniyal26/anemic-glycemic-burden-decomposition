@@ -4613,3 +4613,82 @@ Prioritise scientific novelty, comparative benchmarking and biological identific
 **Status:** Exploratory cross-population investigation completed — 7 December 2026. Preliminary evidence established for Paper 2. Confirmatory validation pending.
 
 ---
+
+<a id="log-dec-14-comparative-validation"></a>
+Research Log — 14 December 2026
+Goal
+Consolidate HG7 manuscript preparation and complete bounded comparative validation against recent shared/private decomposition methods, followed by an exploratory assessment of clinical screening utility. Preserve the original HG7 formulation and reserve independent population validation for the next research phase.
+Manuscript and Editorial Preparation — Script 130
+- Completed 15/15 bibliographic searches, retrieving 425 unique candidate records, including 58 JBI-labelled records and 297 records with abstracts.
+- Identified methodological review/benchmark and biomedical representation precedents for the JBI submission.
+- Reviewed the distinction between canonical mathematical novelty and biomedical methodological contribution.
+- Completed bibliography revisions for Draft 3, preserving all 81 citation keys. Corrected the FiGuRO article-level link and updated the Locatello reference to its published JMLR version.
+The literature audit was a bounded candidate search, not a systematic review or proof of editorial acceptance or novelty. The manuscript remains frozen pending supervisor feedback; the new comparative results have not yet been incorporated.
+Experiments Completed — Scripts 131–134
+- 131 — Bounded comparator validation: Matched structural recovery and biological prediction against FAnchor, FAnchor-Conditional, ProJIVE and full-rank controls. Added original-style recovery probes, normalized chordal distance, CKA, reconstruction gain, survey-adjusted partial R² and calibration.
+- 132 — ProJIVE convergence audit: Replaced the initial EM optimisation with direct marginal likelihood optimisation and analytical gradients, using six starts and stationary-point/likelihood checks.
+- 133 — FAnchor sensitivity audit: Evaluated widths 32/64, training durations 100/300 epochs and two seeds per setting across eight simulation scenarios, with 12 independent repetitions per scenario.
+- 134 — Exploratory clinical utility audit: Evaluated frozen weighted logistic screening models using recorded low ferritin and PHQ-9 ≥ 10 as endpoints. Included discrimination, calibration, operating characteristics and decision-curve net benefit against conventional clinical and representation controls.
+Principal Results
+Structural Comparative Validation
+Comparator	HG7 favoured	Comparator favoured	Inconclusive
+FAnchor (131)	26	0	2
+FAnchor-Conditional (131)	27	0	1
+ProJIVE (132)	16	6	6
+
+
+Counts refer to Holm-adjusted structural recovery contrasts within their respective testing families, not independent studies or a global ranking. Script 132 supersedes the initial ProJIVE comparison.
+
+The corrected ProJIVE audit achieved stationarity and non-deteriorating likelihood for all 400 simulation fits and the biological reference fit. HG7 recovery scores were reproduced to numerical precision (maximum absolute R² difference 1.11e-16). The adapted ProJIVE solver does not establish global optimality.
+FAnchor Architectural Sensitivity
+Completed 1,552/1,552 fits, including biological reference fits, without execution failures. Baseline recovery reproduced to numerical precision.
+Width	Epochs	HG7 shared recovery R²	FAnchor shared recovery R²
+32	100	0.780	0.397
+32	300	0.780	0.319
+64	100	0.780	0.380
+64	300	0.780	0.305
+
+
+The observed shared-factor recovery advantage persisted across the tested configurations. None of the 224 primary sensitivity contrasts survived Holm correction; with 12 independent repetitions, the minimum attainable adjusted p-value was 0.109375. These results are descriptive sensitivity evidence, not additional statistically confirmed victories.
+Biological Prediction
+The corrected ProJIVE comparison yielded one significant contrast favouring ProJIVE and 27 inconclusive contrasts. The FAnchor sensitivity analysis yielded four contrasts favouring HG7, 13 favouring FAnchor variants and 431 inconclusive contrasts. These repeated configurations share participants and do not constitute independent biological confirmations.
+
+The apparent Script 131 HG7 victory over the equivalent Raw7 model was attributable to numerical precision (delta MSE approximately 4.02e-16), not meaningful predictive improvement.
+Exploratory Clinical Screening Utility
+Script 134 v2 completed with zero recorded execution errors. Corrected SAS/XPT decoding of near-zero PHQ item values and resolved the initial FAnchor execution failure. Complete PHQ-9 samples comprised 1,590, 1,952 and 2,118 adults across the three periods; low-ferritin samples comprised 416, 513 and 519 women aged 20–49.
+
+Models were trained on NHANES 2005–2006 and evaluated without refitting in 2007–2008 and 2021–2023.
+Method	Ferritin 2007–08 AUROC	Ferritin 2021–23 AUROC	PHQ-9 2007–08 AUROC	PHQ-9 2021–23 AUROC
+Covariates	0.547	0.507	0.704	0.636
+Hb + RDW	0.877	0.865	0.711	0.634
+HG7 full / Raw7	0.876	0.866	0.715	0.636
+HG7 shared	0.850	0.814	0.701	0.634
+HG7 discordant	0.821	0.824	0.695	0.636
+ProJIVE shared	0.868	0.872	0.697	0.638
+FAnchor H-private	0.871	0.869	0.698	0.641
+
+
+For recent low-ferritin screening, HG7 shared achieved a calibration slope of 1.033 and Brier score of 0.0983, compared with 0.528 and 0.1092 for Hb + RDW and 0.653 and 0.1006 for ProJIVE shared. These descriptive calibration differences did not establish clinical superiority.
+
+None of the six prespecified low-ferritin net-benefit comparisons at the illustrative 10% referral threshold survived Holm correction. Full-rank HG7/Raw7 prediction equivalence passed across both endpoints and both evaluation periods (maximum absolute probability difference approximately 2.27e-14).
+
+PHQ-9 discrimination remained modest, with little improvement over demographic covariates. Low ferritin and PHQ-9 thresholds were screening endpoints, not confirmed clinical diagnoses.
+Interpretation and Scientific Claim Boundaries
+HG7 remains a reversible, physiologically interpretable canonical representation with explicit cross-domain discordance. It demonstrates competitive structural recovery and comparable observed clinical discrimination under the tested conditions, with selective calibration advantages. The principal contribution is the organisation of coupled physiological measurements rather than additional information creation or universal diagnostic improvement.
+
+The experiments do not establish statistical equivalence, global state-of-the-art superiority, causal specificity, clinical net-benefit superiority or independent clinical validity. The D-CCA identity control is algebraic rather than a fresh official replication. ProJIVE is an adapted Python likelihood implementation; FAnchor uses released model code adapted to raw markers, rather than its original embedding task. All NHANES evaluation periods had been examined previously. The screening audit is not an inflammation/assay-harmonised clinical diagnosis study, and its referral thresholds are exploratory.
+Artifacts
+- [Script 130](../EDA/130_jbi_editorial_literature_audit.py) — [Results](../EDA/Results/130_jbi_editorial_literature_audit/)
+- [Script 131](../EDA/131_bounded_comparator_validation.py) — [Results](../EDA/Results/131_bounded_comparator_validation/)
+- [Script 132](../EDA/132_projive_convergence_audit.py) — [Results](../EDA/Results/132_projive_convergence_audit/)
+- [Script 133](../EDA/133_fanchor_sensitivity_audit.py) — [Results](../EDA/Results/133_fanchor_sensitivity_audit/)
+- [Script 134](../EDA/134_clinical_utility_audit.py) — [Final v2 results](../EDA/Results/134_clinical_utility_audit_v2/)
+All ten readout/archive hashes for Scripts 130–134 (final versions) were verified against the supplied manifests. Preserve the three-file aggregate result structure and keep participant-level data local.
+Final Session Decision
+Freeze Scripts 130–134 as the exploratory comparative baseline. No further indiscriminate benchmarking or redesign of HG7 is warranted at this stage. Retain Draft 3 pending supervisor feedback and consider targeted incorporation of the ProJIVE and FAnchor evidence where relevant.
+
+Resume Paper 2 with phenotype availability and harmonisation, cross-population physiological correspondence, physiological encoding and probabilistic inverse inference. Preserve CHARLS as an untouched independent validation population for the planned frozen analysis.
+
+Status: Comparative validation and exploratory screening utility audit completed — 14 December 2026. HG7 unchanged. Clinical decision superiority unestablished. Independent validation pending.
+
+---

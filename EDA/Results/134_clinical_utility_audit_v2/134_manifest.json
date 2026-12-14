@@ -1,0 +1,51 @@
+{
+  "args": {
+    "out": "D:\\Hematological and Glycemic Decomposition of Depression\\EDA\\Results\\134_clinical_utility_audit_v2",
+    "fanchor": "D:\\Hematological and Glycemic Decomposition of Depression\\fanchor",
+    "boot": 999,
+    "fetch_missing": false,
+    "clinical_controls_only": false,
+    "skip_fanchor": false,
+    "self_test": false
+  },
+  "completed": true,
+  "errors": 0,
+  "python": "3.11.16",
+  "numpy": "2.4.6",
+  "pandas": "3.0.5",
+  "source_hashes": {
+    "D:\\Hematological and Glycemic Decomposition of Depression\\EDA\\134_clinical_utility_audit.py": "041f3e28adedbf46e8a865e52627afa797df59b40644c6f528634d7100112e94",
+    "D:\\Hematological and Glycemic Decomposition of Depression\\EDA\\123_biological_specificity_and_leakage_audit.py": "b2e0d7287c704fb795dbd0ba7195b9d69fb99125866b7fca2ed34cfa3c90c5f8",
+    "D:\\Hematological and Glycemic Decomposition of Depression\\EDA\\125_adversarial_comparative_validation.py": "088f0472f0e66d02c9a844fca70b6dc5375f506d324cf81de9e6d909f274b6cb",
+    "D:\\Hematological and Glycemic Decomposition of Depression\\EDA\\Results\\73_frozen_phenotype_map_input.csv": "92b1266d63e8841f173683b01a42a5051db6434c03fd3ecc895b872af2a92962",
+    "D:\\Hematological and Glycemic Decomposition of Depression\\EDA\\131_bounded_comparator_validation.py": "174051d8daf80feecd2ff412646f5e6a0499b5754ed8d3b63958f361793abfe6",
+    "D:\\Hematological and Glycemic Decomposition of Depression\\EDA\\132_projive_convergence_audit.py": "ad986e85905d439a3a5bf3f3a6fffb205033e50a8ee7d03784b1ae283967b00c"
+  },
+  "output_hashes": {
+    "134_results.zip": "6df557862100b8417ee750e776784e456f77416f0d9d5bd43dbc6b040856d364",
+    "134_readout.md": "f6dbae48d317da4bb2107a28c2c165ff2e0a243757f19ecf710e7d05d579af7f"
+  },
+  "primary_family": [
+    [
+      "HG7_shared",
+      "Hb_RDW"
+    ],
+    [
+      "HG7_discordant",
+      "HGI_RDW"
+    ],
+    [
+      "HG7_discordant",
+      "HGI_CBC_PC1"
+    ]
+  ],
+  "primary_threshold": 0.1,
+  "threshold_grid": [
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3
+  ]
+}

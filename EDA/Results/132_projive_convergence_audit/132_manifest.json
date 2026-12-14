@@ -1,0 +1,26 @@
+{
+  "args": {
+    "script131": null,
+    "previous": "D:\\Hematological and Glycemic Decomposition of Depression\\EDA\\Results\\131_bounded_comparator_validation\\131_results.zip",
+    "out": "D:\\Hematological and Glycemic Decomposition of Depression\\EDA\\Results\\132_projive_convergence_audit",
+    "starts": 6,
+    "iters": 3000,
+    "simulation_only": false,
+    "self_test": false
+  },
+  "completed": [
+    "simulation",
+    "biology"
+  ],
+  "errors": 0,
+  "source_hashes": {
+    "D:\\Hematological and Glycemic Decomposition of Depression\\EDA\\132_projive_convergence_audit.py": "ad986e85905d439a3a5bf3f3a6fffb205033e50a8ee7d03784b1ae283967b00c",
+    "D:\\Hematological and Glycemic Decomposition of Depression\\EDA\\131_bounded_comparator_validation.py": "174051d8daf80feecd2ff412646f5e6a0499b5754ed8d3b63958f361793abfe6",
+    "D:\\Hematological and Glycemic Decomposition of Depression\\EDA\\125_adversarial_comparative_validation.py": "088f0472f0e66d02c9a844fca70b6dc5375f506d324cf81de9e6d909f274b6cb",
+    "D:\\Hematological and Glycemic Decomposition of Depression\\EDA\\Results\\131_bounded_comparator_validation\\131_results.zip": "01bdae68b58034e3dc1b0d21fc64181432fead97e35b1f05dcfb7d4dba539294"
+  },
+  "output_hashes": {
+    "132_readout.md": "94d4c93882d3d318f3d695439f71edfba5d0940d5a40afa9a18c8aac24b3d1af",
+    "132_results.zip": "53a5b829892dad959eae084342e31451087e86915921227c57a3bc9c27200c51"
+  }
+}

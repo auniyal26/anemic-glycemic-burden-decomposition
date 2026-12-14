@@ -1,0 +1,64 @@
+{
+  "evaluation_policy": "Relevant original competitor metrics plus common claim-specific metrics, matched dimensions, favourable and adverse settings, report all results; no forced semantic matching.",
+  "version": "2.0",
+  "arguments": {
+    "fanchor": "D:\\Hematological and Glycemic Decomposition of Depression\\fanchor",
+    "out": "D:\\Hematological and Glycemic Decomposition of Depression\\EDA\\Results\\131_bounded_comparator_validation",
+    "reps": 50,
+    "n_train": 500,
+    "n_test": 1500,
+    "epochs": 100,
+    "em_iters": 500,
+    "em_starts": 3,
+    "threads": 1,
+    "boot": 999,
+    "seed": 131,
+    "simulation_only": false,
+    "biology_only": false,
+    "fetch_missing": false,
+    "allow_missing_fanchor": false,
+    "self_test": false
+  },
+  "sources": {
+    "ProJIVE": "https://doi.org/10.1080/10618600.2026.2639081",
+    "ProJIVE_code": "https://github.com/thebrisklab/ProJIVE",
+    "FAnchor": "https://arxiv.org/abs/2611.36054",
+    "FAnchor_code": "https://github.com/vothuckhanhhuyen/fanchor"
+  },
+  "upstream": {
+    "torch": "2.11.0+cu128",
+    "files": {
+      "models\\fanchor.py": "b6004b85d1c51bc725582b781b3f9694f2fbce4ef98c1550ac2c5da867104c1b",
+      "models\\base.py": "bb59d1683c931be461bb8e9d3c085cae797cdf3663450acb4a2b3f69264ec13a"
+    },
+    "commit": "d5ae8498336c067bb8765d04cabecbf66d0defcd"
+  },
+  "python": "3.11.16",
+  "numpy": "2.4.6",
+  "pandas": "3.0.5",
+  "repo_commit": "25414020a79bd18332be09229668a9732b9e29ad",
+  "input_hashes": {
+    "D:\\Hematological and Glycemic Decomposition of Depression\\EDA\\131_bounded_comparator_validation.py": "174051d8daf80feecd2ff412646f5e6a0499b5754ed8d3b63958f361793abfe6",
+    "D:\\Hematological and Glycemic Decomposition of Depression\\EDA\\125_adversarial_comparative_validation.py": "088f0472f0e66d02c9a844fca70b6dc5375f506d324cf81de9e6d909f274b6cb",
+    "D:\\Hematological and Glycemic Decomposition of Depression\\EDA\\123_biological_specificity_and_leakage_audit.py": "b2e0d7287c704fb795dbd0ba7195b9d69fb99125866b7fca2ed34cfa3c90c5f8",
+    "D:\\Hematological and Glycemic Decomposition of Depression\\EDA\\Results\\73_frozen_phenotype_map_input.csv": "92b1266d63e8841f173683b01a42a5051db6434c03fd3ecc895b872af2a92962"
+  },
+  "methods": [
+    "HG7",
+    "Raw7",
+    "DCCA_identity_control",
+    "ProJIVE_EM",
+    "FAnchor",
+    "FAnchor_Cond"
+  ],
+  "completed_phases": [
+    "simulation",
+    "biology"
+  ],
+  "failures": 1,
+  "nonconverged_selected_fits": 105,
+  "output_hashes": {
+    "131_readout.md": "abc7896bddb2f1341184a503c601c1fe1b31f063be5c9883f96b2e9e97921d42",
+    "131_results.zip": "01bdae68b58034e3dc1b0d21fc64181432fead97e35b1f05dcfb7d4dba539294"
+  }
+}

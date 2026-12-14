@@ -1,0 +1,141 @@
+{
+  "args": {
+    "script131": null,
+    "previous": "D:\\Hematological and Glycemic Decomposition of Depression\\EDA\\Results\\131_bounded_comparator_validation\\131_results.zip",
+    "fanchor": "D:\\Hematological and Glycemic Decomposition of Depression\\fanchor",
+    "out": "D:\\Hematological and Glycemic Decomposition of Depression\\EDA\\Results\\133_fanchor_sensitivity_audit",
+    "reps": 12,
+    "threads": 1,
+    "simulation_only": false,
+    "biology_only": false,
+    "self_test": false
+  },
+  "configs": {
+    "FAnchor_w32_e100_s0": {
+      "family": "FAnchor",
+      "width": 32,
+      "epochs": 100,
+      "seed_slot": 0
+    },
+    "FAnchor_w32_e100_s1": {
+      "family": "FAnchor",
+      "width": 32,
+      "epochs": 100,
+      "seed_slot": 1
+    },
+    "FAnchor_w32_e300_s0": {
+      "family": "FAnchor",
+      "width": 32,
+      "epochs": 300,
+      "seed_slot": 0
+    },
+    "FAnchor_w32_e300_s1": {
+      "family": "FAnchor",
+      "width": 32,
+      "epochs": 300,
+      "seed_slot": 1
+    },
+    "FAnchor_w64_e100_s0": {
+      "family": "FAnchor",
+      "width": 64,
+      "epochs": 100,
+      "seed_slot": 0
+    },
+    "FAnchor_w64_e100_s1": {
+      "family": "FAnchor",
+      "width": 64,
+      "epochs": 100,
+      "seed_slot": 1
+    },
+    "FAnchor_w64_e300_s0": {
+      "family": "FAnchor",
+      "width": 64,
+      "epochs": 300,
+      "seed_slot": 0
+    },
+    "FAnchor_w64_e300_s1": {
+      "family": "FAnchor",
+      "width": 64,
+      "epochs": 300,
+      "seed_slot": 1
+    },
+    "FAnchor_Cond_w32_e100_s0": {
+      "family": "FAnchor_Cond",
+      "width": 32,
+      "epochs": 100,
+      "seed_slot": 0
+    },
+    "FAnchor_Cond_w32_e100_s1": {
+      "family": "FAnchor_Cond",
+      "width": 32,
+      "epochs": 100,
+      "seed_slot": 1
+    },
+    "FAnchor_Cond_w32_e300_s0": {
+      "family": "FAnchor_Cond",
+      "width": 32,
+      "epochs": 300,
+      "seed_slot": 0
+    },
+    "FAnchor_Cond_w32_e300_s1": {
+      "family": "FAnchor_Cond",
+      "width": 32,
+      "epochs": 300,
+      "seed_slot": 1
+    },
+    "FAnchor_Cond_w64_e100_s0": {
+      "family": "FAnchor_Cond",
+      "width": 64,
+      "epochs": 100,
+      "seed_slot": 0
+    },
+    "FAnchor_Cond_w64_e100_s1": {
+      "family": "FAnchor_Cond",
+      "width": 64,
+      "epochs": 100,
+      "seed_slot": 1
+    },
+    "FAnchor_Cond_w64_e300_s0": {
+      "family": "FAnchor_Cond",
+      "width": 64,
+      "epochs": 300,
+      "seed_slot": 0
+    },
+    "FAnchor_Cond_w64_e300_s1": {
+      "family": "FAnchor_Cond",
+      "width": 64,
+      "epochs": 300,
+      "seed_slot": 1
+    }
+  },
+  "completed": [
+    "simulation",
+    "biology"
+  ],
+  "errors": 0,
+  "attempted": 1552,
+  "expected": 1552,
+  "python": "3.11.16",
+  "numpy": "2.4.6",
+  "pandas": "3.0.5",
+  "upstream": {
+    "torch": "2.11.0+cu128",
+    "files": {
+      "models\\fanchor.py": "b6004b85d1c51bc725582b781b3f9694f2fbce4ef98c1550ac2c5da867104c1b",
+      "models\\base.py": "bb59d1683c931be461bb8e9d3c085cae797cdf3663450acb4a2b3f69264ec13a"
+    },
+    "commit": "d5ae8498336c067bb8765d04cabecbf66d0defcd"
+  },
+  "source_hashes": {
+    "D:\\Hematological and Glycemic Decomposition of Depression\\EDA\\133_fanchor_sensitivity_audit.py": "afb3666e4a58c031444b01dd2e0188d460368b78320dbed5c88ecefa7874122f",
+    "D:\\Hematological and Glycemic Decomposition of Depression\\EDA\\131_bounded_comparator_validation.py": "174051d8daf80feecd2ff412646f5e6a0499b5754ed8d3b63958f361793abfe6",
+    "D:\\Hematological and Glycemic Decomposition of Depression\\EDA\\125_adversarial_comparative_validation.py": "088f0472f0e66d02c9a844fca70b6dc5375f506d324cf81de9e6d909f274b6cb",
+    "D:\\Hematological and Glycemic Decomposition of Depression\\EDA\\Results\\131_bounded_comparator_validation\\131_results.zip": "01bdae68b58034e3dc1b0d21fc64181432fead97e35b1f05dcfb7d4dba539294",
+    "D:\\Hematological and Glycemic Decomposition of Depression\\EDA\\123_biological_specificity_and_leakage_audit.py": "b2e0d7287c704fb795dbd0ba7195b9d69fb99125866b7fca2ed34cfa3c90c5f8",
+    "D:\\Hematological and Glycemic Decomposition of Depression\\EDA\\Results\\73_frozen_phenotype_map_input.csv": "92b1266d63e8841f173683b01a42a5051db6434c03fd3ecc895b872af2a92962"
+  },
+  "output_hashes": {
+    "133_readout.md": "2d60ab0514196d46a731387a4ad8557ea3e596283253941f66a63a1a3cbb367d",
+    "133_results.zip": "e8e1c2963b06cf78f22ccd2913b3aa6f81084bd8b9e160bd840b817264f268cc"
+  }
+}
