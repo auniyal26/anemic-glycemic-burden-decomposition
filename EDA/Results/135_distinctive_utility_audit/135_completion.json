@@ -1,0 +1,21 @@
+{
+  "complete": true,
+  "scope": "Exploratory NHANES; no new mathematical novelty or external validation claimed",
+  "bootstrap": "Paired stratified PSU; prediction intervals conditional on frozen fits; rank intervals descriptive, not null tests",
+  "seed": 135,
+  "reps": 999,
+  "inputs": {
+    "D:\\Hematological and Glycemic Decomposition of Depression\\EDA\\Results\\73_frozen_phenotype_map_input.csv": "92b1266d63e8841f173683b01a42a5051db6434c03fd3ecc895b872af2a92962",
+    "D:\\Hematological and Glycemic Decomposition of Depression\\EDA\\135_distinctive_utility_audit.py": "c8e676d8fb85c9b8e1fbbb45cb8fe4516a7c78a93fe17956d0ffc24dc0093fd7",
+    "D:\\Hematological and Glycemic Decomposition of Depression\\EDA\\123_biological_specificity_and_leakage_audit.py": "b2e0d7287c704fb795dbd0ba7195b9d69fb99125866b7fca2ed34cfa3c90c5f8",
+    "D:\\Hematological and Glycemic Decomposition of Depression\\EDA\\127_reviewer_directed_validation.py": "d2dfd26f643114d8e3d3964ba64883e54e20c58954b24a0483d31f1f5b1071e8"
+  },
+  "rank_rows": 12,
+  "association_rows": 121,
+  "nested_span_checks": 7,
+  "association_missing_p": 0,
+  "prediction_rows": 181,
+  "contrast_rows": 174,
+  "bootstrap_failures": 0,
+  "interpretation": "Positive contrast favors HG7. Marginal intervals only, not superiority or equivalence tests. Report all results; no holdout selection. Rank 1/2/3 prediction comparisons with different dimension are sensitivities, not fair head-to-head rankings."
+}

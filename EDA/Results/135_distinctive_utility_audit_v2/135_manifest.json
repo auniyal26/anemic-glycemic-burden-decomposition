@@ -1,0 +1,71 @@
+{
+  "version": 2,
+  "complete": true,
+  "seed": 135,
+  "reps": 999,
+  "python": "3.11.16 | packaged by conda-forge | (main, Sep  2 2026, 23:31:17) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "dependencies": {
+    "numpy": "2.4.6",
+    "pandas": "3.0.5",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1",
+    "threadpoolctl": "3.7.0",
+    "tqdm": "4.70.1"
+  },
+  "scope": "Previously examined NHANES, frozen rank-two HG7 unchanged",
+  "inputs": {
+    "D:\\Hematological and Glycemic Decomposition of Depression\\EDA\\Results\\73_frozen_phenotype_map_input.csv": "92b1266d63e8841f173683b01a42a5051db6434c03fd3ecc895b872af2a92962",
+    "D:\\Hematological and Glycemic Decomposition of Depression\\EDA\\135_distinctive_utility_audit.py": "3d2e852360985c94715c506d270e29a89907319aa0db7f2b330fb4b43d592b94",
+    "D:\\Hematological and Glycemic Decomposition of Depression\\EDA\\123_biological_specificity_and_leakage_audit.py": "b2e0d7287c704fb795dbd0ba7195b9d69fb99125866b7fca2ed34cfa3c90c5f8",
+    "D:\\Hematological and Glycemic Decomposition of Depression\\EDA\\127_reviewer_directed_validation.py": "d2dfd26f643114d8e3d3964ba64883e54e20c58954b24a0483d31f1f5b1071e8"
+  },
+  "rank_rows": 12,
+  "association_rows": 121,
+  "nested_span_checks": 1,
+  "association_missing_p": 0,
+  "prediction_rows": 21,
+  "contrast_rows": 14,
+  "primary_tests": 7,
+  "bootstrap_failures": 0,
+  "interpretation": "Positive MSE difference favors HG7. Marginal intervals; Holm correction across the seven new selected-raw comparisons. Rank bootstrap is descriptive, not a sequential null test. All cycles previously examined.",
+  "outputs": {
+    "123_anchor_coverage.csv": {
+      "sha256": "9d3d29b77499c0126b2b65a4e6f2a6a5006a1f2fa5a30320b6246c48251fff49",
+      "bytes": 1000
+    },
+    "135_bootstrap_failures.csv": {
+      "sha256": "2e2cb9c44ddfcca3bb1cc2465b47669d6dfb363c753bbaa6909207a432f9ef47",
+      "bytes": 24
+    },
+    "135_canonical_rank_sensitivity.csv": {
+      "sha256": "b8d727be170bbb95bf744446cc4de06898b9a9dd31ec9ac601f5515d8df06b86",
+      "bytes": 1107
+    },
+    "135_CBC_HGI_augmented_span.csv": {
+      "sha256": "f3a7cd03875b829848d42fa29e51719fe64f76dadbdd6a5fbbc1cad27eee1926",
+      "bytes": 173
+    },
+    "135_development_pair_selection.csv": {
+      "sha256": "910a96f6f756556c4fc2c714ddfbded3d8edc29cdbab6cce45919ab8bb65e341",
+      "bytes": 4249
+    },
+    "135_frozen_contrasts.csv": {
+      "sha256": "729c6b55b670498e32606170cab50dae7a7c4d2449f49967a7439ca549432acc",
+      "bytes": 2430
+    },
+    "135_frozen_performance.csv": {
+      "sha256": "bfc02d399d3feb9f6e4f79bb447d7b7af7e563d7f51395bdf8720ff7ee2e5298",
+      "bytes": 2763
+    },
+    "135_protocol.json": {
+      "sha256": "4b1b7d26ad9719ad63e50c147c751966cf25bdcbeee0a9e2cd7de3640020bade",
+      "bytes": 1226
+    },
+    "135_rank_associations.csv": {
+      "sha256": "56755b14d9b2983fcbc9a80d67c8b345d194910ab99a34a50dacc4a80e638c24",
+      "bytes": 16580
+    }
+  },
+  "archive_sha256": "99ede2345db93ade2ee853467ec17bd4bd82d83fd90317febc268ccedb5529f4"
+}

@@ -1,0 +1,45 @@
+cycle,method,dim,similarity,scope,estimate,lo,hi,valid_reps
+0708,HG_S_r2,2,0.976660048799017,point estimate; common development observations,,,,
+0708,HG_D_r2,2,0.9585525558982444,point estimate; common development observations,,,,
+0708,HG_H_r2,2,0.9858488926590234,point estimate; common development observations,,,,
+0708,HG_G_r2,1,0.9878871044399723,point estimate; common development observations,,,,
+0708,PCA2,2,0.9906983611914537,point estimate; common development observations,,,,
+0708,CBC_PCA2,2,0.9996913595529454,point estimate; common development observations,,,,
+0708,G_PCA2,2,0.9996069960520235,point estimate; common development observations,,,,
+0708,G_PCA1,1,0.9992576031328615,point estimate; common development observations,,,,
+0708,HGI_RDW,2,0.963087800031778,point estimate; common development observations,,,,
+0708,HGI_CBC_PC1,2,0.954160318878357,point estimate; common development observations,,,,
+0708,HGI_FPG,2,1.0,point estimate; common development observations,,,,
+0708,HG_S_r1_refit_interval,1,0.2626030075095197,independently resampled cycle maps; fixed projection frame,0.2626030075095197,0.0008155204696045474,0.9218182165159645,999.0
+0708,HG_D_r1_refit_interval,1,0.2025674322467026,independently resampled cycle maps; fixed projection frame,0.2025674322467026,0.0010022226315440242,0.8682426324513303,999.0
+0708,HG_H_r1_refit_interval,3,0.7314750823738226,independently resampled cycle maps; fixed projection frame,0.7314750823738226,0.666975300042367,0.9419041341456987,999.0
+0708,HG_G_r1_refit_interval,2,0.6212682478628678,independently resampled cycle maps; fixed projection frame,0.6212682478628678,0.5003418773673165,0.9667283625028819,999.0
+0708,HG_S_r2_refit_interval,2,0.9766600487990175,independently resampled cycle maps; fixed projection frame,0.9766600487990175,0.869145900521591,0.9862990026423162,999.0
+0708,HG_D_r2_refit_interval,2,0.9585525558982448,independently resampled cycle maps; fixed projection frame,0.9585525558982448,0.7914637609739158,0.9736809777350572,999.0
+0708,HG_H_r2_refit_interval,2,0.9858488926590233,independently resampled cycle maps; fixed projection frame,0.9858488926590233,0.8644430005865082,0.990225883007902,999.0
+0708,HG_G_r2_refit_interval,1,0.9878871044399721,independently resampled cycle maps; fixed projection frame,0.9878871044399721,0.7811251107282497,0.9986463500413251,999.0
+0708,HG_S_r3_refit_interval,3,0.7437470038359947,independently resampled cycle maps; fixed projection frame,0.7437470038359947,0.6471999779582184,0.9718311870922127,999.0
+0708,HG_D_r3_refit_interval,3,0.7356394305836723,independently resampled cycle maps; fixed projection frame,0.7356394305836723,0.6239557405087349,0.9540101185110168,999.0
+0708,HG_H_r3_refit_interval,1,0.010139473909448861,independently resampled cycle maps; fixed projection frame,0.010139473909448861,0.0018799449143706742,0.9657009525806766,999.0
+2123,HG_S_r2,2,0.9522620050848667,point estimate; common development observations,,,,
+2123,HG_D_r2,2,0.9209442335765232,point estimate; common development observations,,,,
+2123,HG_H_r2,2,0.9512614936932626,point estimate; common development observations,,,,
+2123,HG_G_r2,1,0.6877004226645048,point estimate; common development observations,,,,
+2123,PCA2,2,0.9453280756696869,point estimate; common development observations,,,,
+2123,CBC_PCA2,2,0.998097558948811,point estimate; common development observations,,,,
+2123,G_PCA2,2,0.9996705264046244,point estimate; common development observations,,,,
+2123,G_PCA1,1,0.9919612173036029,point estimate; common development observations,,,,
+2123,HGI_RDW,2,0.9999859040979806,point estimate; common development observations,,,,
+2123,HGI_CBC_PC1,2,0.9806053389986968,point estimate; common development observations,,,,
+2123,HGI_FPG,2,1.0,point estimate; common development observations,,,,
+2123,HG_S_r1_refit_interval,1,0.9710506422997136,independently resampled cycle maps; fixed projection frame,0.9710506422997136,0.7821581018654095,0.98606687834784,999.0
+2123,HG_D_r1_refit_interval,1,0.9421970580278876,independently resampled cycle maps; fixed projection frame,0.9421970580278876,0.6684195805872296,0.9703675324655275,999.0
+2123,HG_H_r1_refit_interval,3,0.9813029990056642,independently resampled cycle maps; fixed projection frame,0.9813029990056642,0.8934173335380333,0.9964778963519603,999.0
+2123,HG_G_r1_refit_interval,2,0.9982453001562777,independently resampled cycle maps; fixed projection frame,0.9982453001562777,0.9053119949219531,0.999423911100354,999.0
+2123,HG_S_r2_refit_interval,2,0.952262005084866,independently resampled cycle maps; fixed projection frame,0.952262005084866,0.7585957538766939,0.9823414232116721,999.0
+2123,HG_D_r2_refit_interval,2,0.9209442335765219,independently resampled cycle maps; fixed projection frame,0.9209442335765219,0.6697167009129423,0.965052595490474,999.0
+2123,HG_H_r2_refit_interval,2,0.9512614936932628,independently resampled cycle maps; fixed projection frame,0.9512614936932628,0.7498713826183089,0.9778767666725796,999.0
+2123,HG_G_r2_refit_interval,1,0.6877004226645017,independently resampled cycle maps; fixed projection frame,0.6877004226645017,0.22433486564326746,0.9670923710093535,999.0
+2123,HG_S_r3_refit_interval,3,0.6657957608024451,independently resampled cycle maps; fixed projection frame,0.6657957608024451,0.6255291689313752,0.8922568673670452,999.0
+2123,HG_D_r3_refit_interval,3,0.664122151594203,independently resampled cycle maps; fixed projection frame,0.664122151594203,0.6019142328657607,0.8767335453853015,999.0
+2123,HG_H_r3_refit_interval,1,0.38527821347908103,independently resampled cycle maps; fixed projection frame,0.38527821347908103,0.001112115758555572,0.9428912925054532,999.0
